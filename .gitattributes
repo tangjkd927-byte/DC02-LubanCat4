@@ -1,0 +1,10 @@
+# Preserve delivered bytes and the SHA-256 manifests.
+/manufacturing/** -text
+/release/** -text
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+/README.md text eol=lf
+/SHA256SUMS.txt text eol=lf
+*.zip binary
+*.xlsx binary
+*.png binary

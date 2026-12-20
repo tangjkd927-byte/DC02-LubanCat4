@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DC02 · R1 两板投板审核与嘉立创下单指引</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf2f2;color:#183749;font:15px/1.65 "Microsoft YaHei","Noto Sans CJK SC",sans-serif}main{max-width:1120px;margin:auto;background:white;padding:30px 4% 55px}header{border-top:6px solid #086f69;padding:20px 0 4px}h1{font-size:30px;margin:5px 0}h2{font-size:22px;margin:28px 0 12px;color:#075e5b;border-bottom:1px solid #b9cece;padding-bottom:7px}h3{font-size:17px;margin:18px 0 5px}p,ul,ol{margin:8px 0 12px}li{margin-bottom:5px}strong,b{color:#005c57}small,.k{font-size:13px;color:#4a6979}.k{font-weight:bold;letter-spacing:1.5px}a{color:#075c9d;text-underline-offset:3px}table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}th,td{padding:8px 11px;border:1px solid #d4e1e2;text-align:left;vertical-align:top}th{background:#155258;color:white}td:first-child{font-weight:bold}tr:nth-child(odd){background:#f3f8f8}.note{background:#fff4d9;color:#754400;border-left:4px solid #d39b35;padding:11px 16px}.links{display:flex;gap:10px;flex-wrap:wrap}.links a{background:#eaf3f8;padding:5px 12px;border-radius:4px;white-space:nowrap}code{font:14px Consolas,monospace;overflow-wrap:anywhere}.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.boards{display:flex;justify-content:space-around;gap:12px}figure{margin:10px 0;text-align:center}img{max-width:100%;vertical-align:top;object-fit:contain}figcaption{color:#486474;font-size:13px;margin-top:5px}.figures img{max-height:550px}.grid img{max-height:310px}.sub{color:#345361;font-size:14px}footer{padding-top:12px;border-top:1px solid #b9cece;color:#456675;margin-top:20px}
+@media(max-width:720px){main{padding:18px 3%}.grid{grid-template-columns:1fr}.boards{display:grid;grid-template-columns:1fr 1fr}table{font-size:12px}td,th{padding:5px}h1{font-size:24px}}
+@page{size:A4;margin:12mm}
+@media print{body{background:white;font-size:10pt}main{padding:0}table,small,.sub,.k,code,figcaption{font-size:9pt}td,th{padding:4px 6px}th{color:#163f49;background:#e4efef}header{padding:5px 0}h1{font-size:20pt}h2{margin:12px 0 8px;font-size:15pt}h3{font-size:12pt}a{color:#084b75}section{break-before:page}tr,figure,.note{break-inside:avoid}.grid img{max-height:50mm}.figures img{max-height:104mm}.links{display:none}}
+</style>
+<main>
+<header><div class="k">DC02　/　E2N-PL　·　R1　　2026-12-21　　首件试制</div>
+<h1>电源板和指示灯板投板指引</h1><p>两款板分别下单。嘉立创 EDA 专业版 4.1.128 已复开检查，生产数据已在本机独立回读。未上传平台、未下单、未打样或通电。</p></header>
+<p class="note">先解压总包。每单只上传对应的 <b>PANEL-Gerber.zip</b>，保持内层 ZIP 原样。贴片步骤配同目录下的 <b>BOM.csv</b> 和 <b>CPL.csv</b>，按单片坐标处理。不要再自动拼板或添加第二套工艺边。总包、源码和 review 目录均不用于上传。</p>
+<table><thead><tr><th>下单选项</th><th>P1R1　电源板</th><th>L1R1　指示灯板</th></tr></thead><tbody>
+<tr><td>裸板参数</td><td>FR-4，双层，1.6 mm，双面成品铜厚 <b>2 oz</b></td><td>FR-4，双层，1.6 mm，双面成品铜厚 <b>1 oz</b></td></tr>
+<tr><td>供选择的表面工艺</td><td colspan="2">建议绿油、白字、无铅沉金、普通过孔双面盖油、无铅贴片、电测。板内勿加订单号，允许放在废边。沉金按试制选项估计，尚未计入实时报价。</td></tr>
+<tr><td>成品单片</td><td>30 × 55 mm，安装孔 Ø2.9，孔距 47</td><td>14 × 31 mm，安装孔 Ø2.4，孔距 20</td></tr>
+<tr><td>用户自拼，同款 1 款</td><td><b>76 × 71 mm</b>，2 列 × 1 行，每拼 2 片</td><td><b>72 × 78 mm</b>，4 列 × 2 行，每拼 8 片</td></tr>
+<tr><td>标准型 SMT</td><td>贴正面。单片 26 行物料，37 件，整拼 74 件</td><td>双面贴。单片 10 行物料，正面 17 件、背面 2 件，整拼 152 件</td></tr>
+<tr><td>PCB 上传文件</td><td><a href="P1R1/DC02-P1R1-PANEL-Gerber.zip">电源板拼板 Gerber</a></td><td><a href="L1R1/DC02-L1R1-PANEL-Gerber.zip">灯板拼板 Gerber</a></td></tr>
+<tr><td>SMT 上传文件</td><td><a href="P1R1/DC02-P1R1-BOM.csv">电源板 BOM</a>　<a href="P1R1/DC02-P1R1-CPL.csv">电源板 CPL</a></td><td><a href="L1R1/DC02-L1R1-BOM.csv">灯板 BOM</a>　<a href="L1R1/DC02-L1R1-CPL.csv">灯板 CPL</a></td></tr>
+<tr><td>完整 V 割线坐标</td><td>X = 8、38、68，Y = 8、63</td><td>X = 8、22、36、50、64，Y = 8、39、70</td></tr>
+</tbody></table>
+<div class="grid"><figure><img src="review/P1R1-panel-top.png" alt="电源板2拼顶面"><figcaption>P1R1　两片同向，外廓 76 × 71 mm</figcaption></figure><figure><img src="review/L1R1-panel-top.png" alt="灯板8拼顶面"><figcaption>L1R1　八片同向，外廓 72 × 78 mm</figcaption></figure></div>
+<p><b>数量按拼后大板核对。</b> 两款分开核价。若报价页显示每款 5 拼，实际是 10 片 P1 和 40 片 L1 裸板。首件可优先尝试各贴 1 拼，实际起订量和拆分贴片以平台允许为准。只做单片裸板或委托重新拼板时，另选对应 <code>unit-only</code> 内的 UNIT 文件。</p>
+<p class="sub">红线为外框及 V 割中心线，四周工艺边各 8 mm。内直线全部贯通 V 割、零间隙，不锣穿。每拼 4 个 Ø3 mm 非金属化定位孔，双面各 4 个 Ø1 mm 光学点，无锡膏。坐标均以顶视图左下角为原点，单位 mm。</p>
+<section><h2>贴片方向与钢网</h2>
+<div class="boards figures"><figure><img src="review/P1R1-unit-top.png"><figcaption>P1 正面，电源焊孔朝上</figcaption></figure><figure><img src="review/L1R1-unit-top.png"><figcaption>L1 正面，LED 朝面板</figcaption></figure><figure><img src="review/L1R1-unit-bottom.png"><figcaption>L1 背面，已镜像至实物视角</figcaption></figure></div>
+<p class="sub">图由生产文件回读绘制。白色为丝印，金色表示阻焊开窗，青色为铜图形。图像不按实物比例打印。CPL 的坐标保持顶视图，底层在文件中没有做二次镜像。</p>
+<h3>给嘉立创工程师的备注 · P1R1</h3>
+<p>同款 2 拼，按 GKO 内直线贯通 V 割。P1 为 2 oz，J1 至 J4 均为后焊线束区，免贴、免印锡膏，J1 和 J2 共 4 个 Ø1.65 mm 成品金属化孔。U1 的 9 脚裸焊盘接 GND，按 GTP 分四窗，每窗 1.00 × 1.40 mm，面积约 61.2%，保留分窗。R9 为使能跨线，0 Ω 必装。安装孔不镀铜。</p>
+<ul><li>U1、U2 的 1 脚均朝左上，U2 必须为 TSOT-23-8 的 -1 型。D1、D2 阴极朝下，D3 阴极朝上。Q1 正面看左下为 1 脚 G。</li><li>正面上边接线从左至右为 +24 V、GND、GND、+5 V。底边为干接点 PB/G 和 RQ/OK/G/3V3。按极性逐针验线。</li></ul>
+<h3>给嘉立创工程师的备注 · L1R1</h3>
+<p>同款 8 拼，GKO 内直线贯通 V 割。正面 D1 绿、D2 和 D3 蓝、D4 黄，四灯的阴极 K 都朝右侧短杠。背面只贴 J1 和 C1。J1 为顶插型 BM05B-SRSS-TB，背视时三角旁下端是 1 脚，上端是 5 脚，两个固定耳也需焊接。安装孔不镀铜。</p>
+<ul><li>J1 在顶视投影下，1 脚为 (8.675, 13.5)，5 脚为 (8.675, 17.5)。文件沿用专业版焊盘包络中点 (9.938, 15.5) 和封装原点 (10, 15.5)。现场吸取中心依实物本体确定。核对五个小焊盘和两个固定耳全部对齐，勿仅按包络中心调整。</li>
+<li>J1 从 1 至 5 依次为 GND、NET、CAM2、CAM1、3V3。只接 3.3 V。LED 露出高度与后装光柱的名义间隙为 0.45 mm，首件需测量。</li></ul>
+</section><section><h2>三轮审核记录</h2>
+<h3>第一轮　原理、选料与封装</h3>
+<p>P1 的额定任务为受控 24 V 输入、5 V / 5 A 设计目标。AP64502 的基准按 0.8 V，反馈 52.3 kΩ / 10 kΩ 得 4.984 V。按 6.8 µH、500 kHz 和 24 V 输入，满载理想峰值约 5.58 A。电感取 −20%、开关频率取 450 kHz，理想峰值约 5.81 A，低于手册 6.8 A 最小峰值限流。电感饱和电流标称 13.5 A。以上计算未覆盖温升、动态负载或偏压下有效参数。</p>
+<p>核对 U1 和 U2 的引脚、开漏使能、待机电源、KILL 逻辑、保险丝与 TVS 极性。按厂家推荐焊盘将 B560C 的中心距从 6.20 改为 6.90 mm，每焊盘 2.50 × 3.30 mm，D1 中心沿 Y 减少 0.35 mm 至 36.80 mm。F1 按 451 系列改为 1.96 × 3.15 mm 焊盘、4.91 mm 中心距。原理图和 PCB 的两个封装库同步更新，端子、网名、极性不变。U1 裸焊盘保留 2.613 × 3.502 mm。36 行贴片料给出确定的首选型号与物料号，U2 采用同型号 -1 的 #TRMPBF 卷装。</p>
+<p>L1 按低电流灯珠的典型压降估算绿、蓝约 0.96 mA，黄约 0.97 mA，亮度要用首件确认。复核 PMV16XNR、四只 LED 的方向和背面 JST 插座。两路视频状态与网络状态均依赖主板 GPIO 软件，P1 短按正常关机也依赖 Linux 应答。本次未改软件。</p>
+<h3>第二轮　制板与装配间距</h3>
+<table><tr><th>检查，单位 mm</th><th>P1 → P1R1</th><th>L1 → L1R1</th></tr>
+<tr><td>最窄走线</td><td>0.240 → 0.240</td><td>0.220 → 0.220</td></tr>
+<tr><td>最小异网铜间距</td><td>0.205 → 0.240</td><td>0.237 → 0.230</td></tr>
+<tr><td>铜至板边</td><td>0.450 → 0.600</td><td>0.370 → 0.510</td></tr>
+<tr><td>最小焊盘至其他钻孔</td><td>0.282 → 0.375</td><td>0.412 → 0.412</td></tr>
+<tr><td>成品过孔设计</td><td>38 个，Ø0.30 / Ø0.65</td><td>8 个，Ø0.30 / Ø0.65</td></tr>
+<tr><td>最小名义阻焊桥</td><td>0.180</td><td>0.210</td></tr></table>
+<p>调整 P1 的使能线、接地过孔和底面地铜边界，形成贴片焊盘外的过孔间隔。L1 正面 3.3 V 母线内移，背面地线内收并局部改为 0.22 mm。保留固定孔、接插件、灯位和板框。按 E2N-PL 器件包络投影，同面最小间隔分别约 0.320 和 0.805 mm。D1 至已建模圆线采样边界约 5.18 mm。仅复核变化位置与名义包络，外壳模型沿用，实装仍需复核线束、盲孔和分板毛刺。</p>
+<h3>第三轮　原生检查和交付文件回读</h3>
+<p>两份原理图严格检查通过。PCB 详细检查均为 0 违规、0 失败，飞线计算开启且为 0。每份图纸 1 条跨文档索引提示均已在 .eprj3 的 profile 内核对，格式错误与警告为 0。复开副本与交付源文件校验值一致。P1 共 98 个电气焊盘，L1 共 46 个，按位号与脚号核对网络。</p>
+<p>CAM 以修订版源文件生成。与专业版原生导出比对有效铜层、板框、钻孔、贴片层面、角度和 1 脚位置。非金属安装孔不保留原生导出中与钻孔等大的圆形铜图形。另行处理丝印避让、阻焊每边扩 0.045 mm、焊线区和 U1 钢网、工艺边、光学点及 V 割。单片回读 P1 为 23 个网络、L1 为 15 个，拼后分别为 46 和 120 个。扣除全部钻孔，按金属化孔连通两面，未发现断路、异网短接、跨片导通或非光学点孤铜。</p>
+<div class="links"><a href="review/verification.json">机器检查记录</a><a href="review/parts.csv">选料与来源</a><a href="review/DC02-P1R1-nets.csv">电源板逐脚记录</a><a href="review/DC02-L1R1-nets.csv">灯板逐脚记录</a></div>
+</section>
+<section><h2>提交与首件验收</h2>
+<h3>提交前逐一确认</h3>
+<ol><li>PCB 页面选择拼板出货和同款自拼。板厚、铜厚和表面工艺在订单中填写，文件不能代替这些选项。确认分板线只做 V 割，板边没有被误识别为铣槽。不可将 L1 按单面贴装。</li>
+<li>SMT 选择<b>单片 BOM / 单片坐标</b>。不要按行数推算实际数量。核对单片 37 和 19 件，检查 U1、U2、D1～D4、Q1～Q3 和背面 J1 的实物叠图。若平台只能接受整拼坐标，先由工程人员按单片阵列确认，严禁把单片当整拼直接贴。</li>
+<li>请核对库存、最小起购、特殊器件、钢网与余料费用。三个编号由立创国际站对应型号核实，境内贴片供料待核。其余器件有立创商城候选页，同样未锁库存。缺料时优先原型号客供或待料，避免自动改封装、改极性或换普通亮度 LED。</li></ol>
+<table><tr><th>重点位号</th><th>订货号 / 立创编号</th><th>工程确认项</th></tr>
+<tr><td>P1 U1</td><td><a href="https://www.lcsc.com/product-detail/C3192344.html">AP64502SP-13 · C3192344</a></td><td>SO-8EP，底部接地和钢网分窗</td></tr>
+<tr><td>P1 U2</td><td><a href="https://item.szlcsc.com/608431.html">LTC2954ITS8-1#TRMPBF · C580654</a></td><td>TS8、高有效 -1，禁止换为 -2</td></tr>
+<tr><td>L1 D2、D3</td><td><a href="https://www.lcsc.com/product-detail/C5200747.html">APT1608LVBC/D · C5200747</a></td><td>低电流蓝灯，注意型号中的 L</td></tr>
+<tr><td>L1 Q1～Q3</td><td><a href="https://www.lcsc.com/product-detail/C110920.html">PMV16XNR · C110920</a></td><td>SOT-23，1 G / 2 S / 3 D</td></tr></table>
+<h3>首件验证边界</h3>
+<p class="note">本轮仅放行首件资料。未实测 5 A 连续输出、20 m 长线插拔、封闭壳温升、开关机应答或灯板亮度。不要直接带鲁班猫和相机做首次上电。禁止把 24 V 接至主板或网口。</p>
+<ul><li>先无电检查极性、焊桥、对地阻值、U1 裸焊盘、焊孔和 J1 插合。后续经授权后使用独立限流电源与电子负载，逐级检验空载、1 / 3 / 4 / 5 A、启动、负载阶跃、稳态热点及输出纹波，记录板端与主板端电压。</li>
+<li>输入按受控电源最高 24 V 含容差评估。SMBJ24A 规定脉冲的钳位可到 38.9 V，降压器工作上限 40 V。实线过冲余量有限，须核电源限流、源端保护、接点与浪涌波形。超出器件额定条件应停止测试并改保护。输出未设独立过压切断或反灌隔离，采用单源供电。</li>
+<li>野火标示主板 Type-C 供电 5 V / 4 A。板上 5 A 目标不等于线束、主板和 USB 口允许通过 5 A。另核定制线 CC、线阻、主板版本和启动时 GPIO 电平。断网、正常关机与长按强关分别验证，确认两路录像能保存。</li></ul>
+<h3>厂商资料</h3>
+<p class="sub"><a href="https://www.jlc.com/portal/vtechnology.html">嘉立创制程</a> · <a href="https://www.jlc.com/portal/server_guide_69.html">V 割</a> · <a href="https://www.jlc.com/portal/server_guide_51514.html">拼板</a> · <a href="https://www.jlc.com/portal/server_guide_30669.html">贴片产线</a> · <a href="https://www.jlc.com/portal/server_guide_4070.html">BOM 字段</a> · <a href="https://www.jlc.com/portal/server_guide_53182.html">坐标格式</a> · <a href="https://m.jlc.com/portal/q2i15946.html">单片坐标</a><br>
+<a href="https://www.diodes.com/datasheet/download/AP64502.pdf">AP64502 第 3、6、20 页</a> · <a href="https://www.analog.com/en/products/ltc2954.html">LTC2954</a> · <a href="https://www.bourns.com/docs/product-datasheets/srp1038a.pdf">电感</a> · <a href="https://www.diodes.com/datasheet/download/B560C.pdf">B560C 第 4 页</a> · <a href="https://www.digikey.com/en/products/detail/littelfuse-inc/045102-5MRL/700823">045102.5MRL</a> · <a href="https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e">SMBJ</a><br>
+<a href="https://www.jst-mfg.com/product/pdf/eng/eSH.pdf">JST SH</a> · <a href="https://www.kingbrightusa.com/images/catalog/SPEC/APT1608LZGCK.pdf">绿灯</a> · <a href="https://www.kingbrightusa.com/images/catalog/SPEC/APT1608LVBC-D.pdf">蓝灯</a> · <a href="https://www.kingbrightusa.com/images/catalog/SPEC/APT1608LSYCK-J3-PRV.pdf">黄灯</a> · <a href="https://assets.nexperia.com/documents/data-sheet/PMV16XN.pdf">PMV16XN</a> · <a href="https://doc.embedfire.com/linux/rk3588/quick_start/zh/latest/quick_start/lubancat/lubancat4.html">鲁班猫 4</a></p>
+<footer>源工程在 source 下，保持原工程名和内部标识。与旧版分目录打开，以板上 R1 字样、目录和 SHA256SUMS.txt 为准。源工程为单板。直接重导会失去本批的定制钢网和拼板处理。</footer>
+</section></main></html>

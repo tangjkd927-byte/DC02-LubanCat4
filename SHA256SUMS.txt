@@ -1,0 +1,5 @@
+b9039184b6f20f4e0974d8cff795ce54101e58fbf1dfc107d9014e0517c26801  manufacturing/DC02-PL-R1-首件生产包.zip
+eac5d7a79180646401e752a78a48fecff2b27f6fada950857b97463dcb55d7fb  release/DC02-E2N-PL-整机BOM.xlsx
+7d5580b897bbbba73e643a26e00068904516e1018b49c46866da750713c74590  release/DC02-E2N-PL-采购链接与单台成本.xlsx
+0c55327efbc5af5b295eeb819d0ef5cb837db43a0bf1403f07c2686ffc81dcec  release/DC02-enclosure-E2N-PL.zip
+9db1cee0ef58400c3db6a87b07015233a83dfa2f75a6291fa02685ff857e55e3  release/overview.png

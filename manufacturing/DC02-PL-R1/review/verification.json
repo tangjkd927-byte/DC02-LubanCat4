@@ -1,0 +1,604 @@
+{
+  "version": "DC02-PL-R1",
+  "eda": "4.1.128.eafc08c8",
+  "before": {
+    "P1": {
+      "min_trace": 0.24,
+      "min_space": [
+        0.20500000000000182,
+        "EN",
+        "wire74",
+        "RT",
+        "R2.1"
+      ],
+      "edge": 0.4499999999999993,
+      "mount_gap": [
+        1.9499999999999982,
+        "fill3",
+        2
+      ],
+      "min_pad_gap": [
+        0.2699999999999996,
+        "C2.1",
+        "C1.1"
+      ],
+      "pad_near_drill": [
+        0.2824638713233759,
+        "D2.2",
+        "v2"
+      ],
+      "min_drill_gap": [
+        0.5499999999999996,
+        "v10",
+        "v8"
+      ],
+      "drill_to_edge": 1.2499999999999987,
+      "epcb_sha256": "598d2a364d1a353dd25d7df28a4e1ec04a9adfbec77e032461051964af187302"
+    },
+    "L1": {
+      "min_trace": 0.22,
+      "min_space": [
+        0.23726695079623752,
+        "CAM1_IN",
+        "via3",
+        "GND",
+        "J1.7"
+      ],
+      "edge": 0.37,
+      "mount_gap": [
+        1.4449999999999996,
+        "wire32",
+        2
+      ],
+      "min_pad_gap": [
+        0.2999999999999998,
+        "Q1.3",
+        "D2.1"
+      ],
+      "pad_near_drill": [
+        0.41222771187482443,
+        "J1.7",
+        "v3"
+      ],
+      "min_drill_gap": [
+        1.8242645786248002,
+        "v2",
+        "v0"
+      ],
+      "drill_to_edge": 1.1899999999999997,
+      "epcb_sha256": "21024f1dfe7fb00027114510154560b5fba5b92ef3aa88776f0a1ffc5a4c0a9c"
+    }
+  },
+  "final": {
+    "P1": {
+      "min_trace": 0.24,
+      "min_space": [
+        0.24033008588990848,
+        "VIN",
+        "wire8",
+        "DAMP",
+        "R1.2"
+      ],
+      "edge": 0.6000000000000001,
+      "mount_gap": [
+        1.9499999999999982,
+        "fill3",
+        2
+      ],
+      "min_pad_gap": [
+        0.2699999999999996,
+        "C2.1",
+        "C1.1"
+      ],
+      "pad_near_drill": [
+        0.37499999999999856,
+        "R14.2",
+        "v17"
+      ],
+      "min_drill_gap": [
+        0.5499999999999996,
+        "v10",
+        "v8"
+      ],
+      "drill_to_edge": 1.2499999999999987,
+      "silk_omitted_1": [],
+      "electrical_pad_count": 98,
+      "epcb_sha256": "0474863e1abca652a3ecdffaca838db53dc8863db37010a0c1fe191d4d15ed1d",
+      "connections_unchanged": true,
+      "board_layers": 2,
+      "design_copper_oz": 2,
+      "component_qty": 37,
+      "min_mask_bridge": 0.18,
+      "min_annular_ring_mm": 0.17500000000000002,
+      "copper_edge_mm": 0.6,
+      "all_masks_outside_via_drills": true
+    },
+    "L1": {
+      "min_trace": 0.22,
+      "min_space": [
+        0.22999999999999998,
+        "IO3V3",
+        "wire12",
+        "CAM1_A",
+        "R2.2"
+      ],
+      "edge": 0.51,
+      "mount_gap": [
+        1.4449999999999996,
+        "wire32",
+        2
+      ],
+      "min_pad_gap": [
+        0.2999999999999998,
+        "Q1.3",
+        "D2.1"
+      ],
+      "pad_near_drill": [
+        0.41222771187482443,
+        "J1.7",
+        "v3"
+      ],
+      "min_drill_gap": [
+        1.8242645786248002,
+        "v2",
+        "v0"
+      ],
+      "drill_to_edge": 1.1899999999999997,
+      "silk_omitted_1": [],
+      "silk_omitted_2": [],
+      "electrical_pad_count": 46,
+      "epcb_sha256": "209299478c2b8d6242cb00008c01128a3360ddeea70b0991a1df9773d83a8a0e",
+      "connections_unchanged": true,
+      "board_layers": 2,
+      "design_copper_oz": 1,
+      "component_qty": 19,
+      "min_mask_bridge": 0.21,
+      "min_annular_ring_mm": 0.17500000000000002,
+      "copper_edge_mm": 0.51,
+      "all_masks_outside_via_drills": true
+    }
+  },
+  "native": {
+    "P1": {
+      "cli": {
+        "s": [
+          "ff7baa5c408706d8",
+          1
+        ],
+        "p": [
+          "dc3751a59312eede",
+          3
+        ],
+        "schematic": true,
+        "drc": {
+          "state": "passed",
+          "totalCount": 0,
+          "failedItems": 0,
+          "violations": [],
+          "checkedAt": 1797783384972,
+          "groups": [
+            {
+              "name": "Clearance Error",
+              "count": 0
+            },
+            {
+              "name": "Clearance Error in the same footprint",
+              "count": 0
+            },
+            {
+              "name": "Physical Error",
+              "count": 0
+            },
+            {
+              "name": "Differential Pair Error",
+              "count": 0
+            },
+            {
+              "name": "Connection Error",
+              "count": 0
+            },
+            {
+              "name": "Netlist Error",
+              "count": 0
+            },
+            {
+              "name": "Panel Interference",
+              "count": 0
+            },
+            {
+              "name": "Creepage Error",
+              "count": 0
+            }
+          ]
+        },
+        "active": "active",
+        "rat": {
+          "items": [],
+          "hasMore": false,
+          "total": 0
+        }
+      },
+      "source_checks": {
+        "V": {
+          "error": 0,
+          "warning": 0,
+          "info": 1,
+          "byCode": {
+            "REF_UNVERIFIABLE": 1
+          }
+        },
+        "S": {
+          "error": 0,
+          "warning": 0,
+          "info": 1,
+          "byCode": {
+            "REF_UNVERIFIABLE": 1
+          }
+        }
+      },
+      "drills_match": true,
+      "geometry_delta_mm2": {
+        "GTL": 0.0,
+        "GBL": 0.0,
+        "GKO": 0.0
+      },
+      "all_cpl_refs_and_pin1_verified": true
+    },
+    "L1": {
+      "cli": {
+        "s": [
+          "85451e60845bfda0",
+          1
+        ],
+        "p": [
+          "7f87fcd3859a71ef",
+          3
+        ],
+        "schematic": true,
+        "drc": {
+          "state": "passed",
+          "totalCount": 0,
+          "failedItems": 0,
+          "violations": [],
+          "checkedAt": 1797783384911,
+          "groups": [
+            {
+              "name": "Clearance Error",
+              "count": 0
+            },
+            {
+              "name": "Clearance Error in the same footprint",
+              "count": 0
+            },
+            {
+              "name": "Physical Error",
+              "count": 0
+            },
+            {
+              "name": "Differential Pair Error",
+              "count": 0
+            },
+            {
+              "name": "Connection Error",
+              "count": 0
+            },
+            {
+              "name": "Netlist Error",
+              "count": 0
+            },
+            {
+              "name": "Panel Interference",
+              "count": 0
+            },
+            {
+              "name": "Creepage Error",
+              "count": 0
+            }
+          ]
+        },
+        "active": "active",
+        "rat": {
+          "items": [],
+          "hasMore": false,
+          "total": 0
+        }
+      },
+      "source_checks": {
+        "V": {
+          "error": 0,
+          "warning": 0,
+          "info": 1,
+          "byCode": {
+            "REF_UNVERIFIABLE": 1
+          }
+        },
+        "S": {
+          "error": 0,
+          "warning": 0,
+          "info": 1,
+          "byCode": {
+            "REF_UNVERIFIABLE": 1
+          }
+        }
+      },
+      "drills_match": true,
+      "geometry_delta_mm2": {
+        "GTL": 0.0,
+        "GBL": 0.0,
+        "GKO": 0.0
+      },
+      "all_cpl_refs_and_pin1_verified": true
+    }
+  },
+  "cam": [
+    {
+      "file": "P1R1/unit-only/DC02-P1R1-UNIT-Gerber.zip",
+      "sha256": "47ea40b0166c75fe4bc56423efe50ae408f3f4b49c00122ee131c3ebf589e363",
+      "mm": [
+        30,
+        55
+      ],
+      "tiles": [
+        1,
+        1
+      ],
+      "origins": [
+        [
+          0,
+          0
+        ]
+      ],
+      "vcut_x": [],
+      "vcut_y": [],
+      "marks": [],
+      "nets": 23,
+      "pth": 42,
+      "npth": 2,
+      "gerber_objects": {
+        "GTL": 270,
+        "GBL": 43,
+        "GTS": 98,
+        "GBS": 4,
+        "GTP": 91,
+        "GTO": 595,
+        "GKO": 4
+      }
+    },
+    {
+      "file": "P1R1/DC02-P1R1-PANEL-Gerber.zip",
+      "sha256": "bd3ecf84d8119826cf90e567b6bfb5a8ddb53797db8de8771111789043cce20d",
+      "mm": [
+        76,
+        71
+      ],
+      "tiles": [
+        2,
+        1
+      ],
+      "origins": [
+        [
+          8,
+          8
+        ],
+        [
+          38,
+          8
+        ]
+      ],
+      "vcut_x": [
+        8,
+        38,
+        68
+      ],
+      "vcut_y": [
+        8,
+        63
+      ],
+      "marks": [
+        [
+          17,
+          3.85
+        ],
+        [
+          59,
+          3.85
+        ],
+        [
+          12,
+          67.15
+        ],
+        [
+          59,
+          67.15
+        ]
+      ],
+      "nets": 46,
+      "pth": 84,
+      "npth": 8,
+      "gerber_objects": {
+        "GTL": 544,
+        "GBL": 90,
+        "GTS": 200,
+        "GBS": 12,
+        "GTP": 182,
+        "GTO": 1227,
+        "GKO": 9
+      }
+    },
+    {
+      "file": "L1R1/unit-only/DC02-L1R1-UNIT-Gerber.zip",
+      "sha256": "5516393185430cec8b874d11a16af286933a09f84a112df6dd3a9e28a8e4f6ff",
+      "mm": [
+        14,
+        31
+      ],
+      "tiles": [
+        1,
+        1
+      ],
+      "origins": [
+        [
+          0,
+          0
+        ]
+      ],
+      "vcut_x": [],
+      "vcut_y": [],
+      "marks": [],
+      "nets": 15,
+      "pth": 8,
+      "npth": 2,
+      "gerber_objects": {
+        "GTL": 89,
+        "GBL": 46,
+        "GBS": 9,
+        "GBP": 9,
+        "GTS": 37,
+        "GTP": 37,
+        "GTO": 310,
+        "GBO": 187,
+        "GKO": 4
+      }
+    },
+    {
+      "file": "L1R1/DC02-L1R1-PANEL-Gerber.zip",
+      "sha256": "cef182947dddc79109a22d98b16f1127422fec919b1fb28a3f7df3c61e561096",
+      "mm": [
+        72,
+        78
+      ],
+      "tiles": [
+        4,
+        2
+      ],
+      "origins": [
+        [
+          8,
+          8
+        ],
+        [
+          22,
+          8
+        ],
+        [
+          36,
+          8
+        ],
+        [
+          50,
+          8
+        ],
+        [
+          8,
+          39
+        ],
+        [
+          22,
+          39
+        ],
+        [
+          36,
+          39
+        ],
+        [
+          50,
+          39
+        ]
+      ],
+      "vcut_x": [
+        8,
+        22,
+        36,
+        50,
+        64
+      ],
+      "vcut_y": [
+        8,
+        39,
+        70
+      ],
+      "marks": [
+        [
+          17,
+          3.85
+        ],
+        [
+          55,
+          3.85
+        ],
+        [
+          12,
+          74.15
+        ],
+        [
+          55,
+          74.15
+        ]
+      ],
+      "nets": 120,
+      "pth": 64,
+      "npth": 20,
+      "gerber_objects": {
+        "GTL": 716,
+        "GBL": 372,
+        "GBS": 76,
+        "GBP": 72,
+        "GTS": 300,
+        "GTP": 296,
+        "GTO": 2515,
+        "GBO": 1496,
+        "GKO": 12
+      }
+    }
+  ],
+  "mechanical": {
+    "P1": {
+      "nominal_body_gap": [
+        0.31999999999999673,
+        "P1-C1",
+        "P1-C2"
+      ],
+      "overlap": []
+    },
+    "L1": {
+      "nominal_body_gap": [
+        0.8049999999999997,
+        "L1-R10",
+        "L1-R7"
+      ],
+      "overlap": []
+    },
+    "P1-D1": {
+      "round_wire_point_sample_mm": [
+        5.182794811483678,
+        "KEY GND"
+      ],
+      "center": [
+        71.6,
+        112.80000000000001,
+        10.975
+      ],
+      "envelope": [
+        6.25,
+        8.15,
+        2.75
+      ]
+    },
+    "P1-F1": {
+      "round_wire_point_sample_mm": [
+        1.9049999999999985,
+        "DC24 positive"
+      ],
+      "center": [
+        71.25,
+        121.42,
+        11.075
+      ],
+      "envelope": [
+        2.8,
+        6.3,
+        2.95
+      ]
+    }
+  }
+}
