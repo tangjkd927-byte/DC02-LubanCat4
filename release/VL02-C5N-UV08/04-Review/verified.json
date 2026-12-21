@@ -1,0 +1,95 @@
+{
+  "product": "USB CAMERA GATEWAY  VL-02",
+  "drawing_series": "DC02-C5N",
+  "uv_reference": "UV08",
+  "units": "mm",
+  "dwg": "AC1032",
+  "parts": {
+    "DC02-C5N-Hull": {
+      "scale": 1,
+      "format": "A3",
+      "entity_counts": {
+        "T": 128,
+        "L": 2094,
+        "C": 42,
+        "A": 101
+      },
+      "template_inserts": 2,
+      "product_label_width_mm": 41.1775,
+      "title_field_limit_mm": 54.0,
+      "pdf_metadata_title": "USB CAMERA GATEWAY  VL-02",
+      "dwg_readback": "passed",
+      "pdf_text_and_geometry": "passed",
+      "pixel_difference_outside_permitted_text": 0,
+      "pixel_differences_in_permitted_text": {
+        "product": 2940,
+        "revision_field": 107,
+        "printing_note": 122
+      },
+      "sha256": {
+        "DC02-C5N-Hull.pdf": "458838ba5e0f1a108825b0feddff1dfdad787386b3651621d5f8a9397e00a70a",
+        "DC02-C5N-Hull.dwg": "e0b03d1fdad5aca4fa88fdc13a6a7ee6ad2f76cdc09abeaf84ab4c4144f74149"
+      },
+      "source_sha256": {
+        "DC02-C5N-Hull.pdf": "9081d0f891032bddfcbfa21ba54e7422e6d5150b249f58dea79a6e6898fab832",
+        "DC02-C5N-Hull.dwg": "32865b51183b387ab8bcce8fbc8a7a4302af7b51539bec96edc4eaee6b9a4ff3"
+      }
+    },
+    "DC02-C5N-Lid": {
+      "scale": 1,
+      "format": "A3",
+      "entity_counts": {
+        "T": 74,
+        "L": 2225,
+        "A": 8,
+        "C": 10
+      },
+      "template_inserts": 2,
+      "product_label_width_mm": 41.1775,
+      "title_field_limit_mm": 54.0,
+      "pdf_metadata_title": "USB CAMERA GATEWAY  VL-02",
+      "dwg_readback": "passed",
+      "pdf_text_and_geometry": "passed",
+      "pixel_difference_outside_permitted_text": 0,
+      "pixel_differences_in_permitted_text": {
+        "product": 2940
+      },
+      "sha256": {
+        "DC02-C5N-Lid.pdf": "7ce62a969bf54e09a6bb87ffa2750d797a0d28c2901f7333169518d1482804df",
+        "DC02-C5N-Lid.dwg": "cea990e55a8fe537572f9fa6d4bbf248985abc6066cee17c3de44d8acb8c2cc8"
+      },
+      "source_sha256": {
+        "DC02-C5N-Lid.pdf": "977b984ca73beb5eec6f5ff1750f0c37c215840ea3d13911c2a8ebf52900f105",
+        "DC02-C5N-Lid.dwg": "3c7770f73464bae2478ca1620eb39ce3c3b3de38794e8f8d56934884d03bc700"
+      }
+    },
+    "DC02-C5N-Block": {
+      "scale": 5,
+      "format": "A3",
+      "entity_counts": {
+        "T": 46,
+        "L": 677,
+        "C": 3,
+        "A": 2
+      },
+      "template_inserts": 2,
+      "product_label_width_mm": 41.1775,
+      "title_field_limit_mm": 54.0,
+      "pdf_metadata_title": "USB CAMERA GATEWAY  VL-02",
+      "dwg_readback": "passed",
+      "pdf_text_and_geometry": "passed",
+      "pixel_difference_outside_permitted_text": 0,
+      "pixel_differences_in_permitted_text": {
+        "product": 2940
+      },
+      "sha256": {
+        "DC02-C5N-Block.pdf": "c4f3b59e9552b3ac93585df6c12f72067432a3e9031e978126c753a7ccd1461b",
+        "DC02-C5N-Block.dwg": "00675ee0bc35bd8463a2a5ace75d4a1bf379ca6d77273e49c6754b35e3e3ee9d"
+      },
+      "source_sha256": {
+        "DC02-C5N-Block.pdf": "c1f38d87c638ad9163e00527593c3000e169c736155741498b34cef0cb31742a",
+        "DC02-C5N-Block.dwg": "e93b6f0e9cd04aaab0596abb10b0eb27847ca15b076911ba92f62c4d847d7ffd"
+      }
+    }
+  }
+}

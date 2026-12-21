@@ -30,6 +30,11 @@
 !/manufacturing/TwinLink-DC02-M2-UV04/
 !/manufacturing/TwinLink-DC02-M2-UV04.zip
 
+# VL-02 C5N / UV08 交付件
+!/release/VL02-C5N-UV08/
+!/release/VL02-C5N-UV08-完整资料.zip
+!/manufacturing/VL02-C5N-UV08/
+
 # 编辑器和 EDA 临时文件
 **/__pycache__/
 **/.cache/

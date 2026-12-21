@@ -1,0 +1,10 @@
+VL02-UV08-SIDE.dwg   83 objects, 12 dimensions, 35 rings, 1796 points, layers + units OK
+VL02-UV08-SIDE.dxf   83 objects, 12 dimensions, 35 rings, 1796 points, layers + units OK
+VL02-UV08-FRONT.dwg   142 objects, 7 dimensions, 36 rings, 1434 points, layers + units OK
+VL02-UV08-FRONT.dxf   142 objects, 7 dimensions, 36 rings, 1434 points, layers + units OK
+VL02-UV08-REAR.dwg   73 objects, 5 dimensions, 19 rings, 477 points, layers + units OK
+VL02-UV08-REAR.dxf   73 objects, 5 dimensions, 19 rings, 477 points, layers + units OK
+VL02-UV08-FR.dwg   215 objects, 12 dimensions, 55 rings, 1911 points, layers + units OK
+VL02-UV08-FR.dxf   215 objects, 12 dimensions, 55 rings, 1911 points, layers + units OK
+VL02-UV08-FRS.dwg   298 objects, 24 dimensions, 90 rings, 3707 points, layers + units OK
+VL02-UV08-FRS.dxf   298 objects, 24 dimensions, 90 rings, 3707 points, layers + units OK

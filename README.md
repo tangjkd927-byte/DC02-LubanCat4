@@ -1,6 +1,45 @@
-# 双镜通 TwinLink DC-02 · 双路 USB 摄像头网络转换盒
+# VL-02 · USB CAMERA GATEWAY
 
-**当前首件版采用 UV 04 白字标识和 E2N-PL-M2 分体散热外壳，配 P1R1 电源板和 L1R1 指示灯板。**
+双路 USB 摄像头转以太网，**C5N 结构 / UV08 白墨标识**。右侧按顺序保留 CRT 公司图标和白框、USB CAMERA GATEWAY、VL-02。前面板有两个 USB 插座和五个指示灯窗，后面板为电源与网络混合座和按键。
+
+[下载完整资料 ZIP](release/VL02-C5N-UV08-完整资料.zip) · [CNC 加工包 ZIP](release/VL02-C5N-UV08/03-CNC/VL02-C5N-UV08-CNC.zip) · [UV 图纸包 ZIP](release/VL02-C5N-UV08/VL02-UV08-UV图纸.zip) · [整机效果图 PDF](release/VL02-C5N-UV08/02-Views/VL02-UV08-整机效果图.pdf)
+
+![VL-02 右侧与前端外观](release/VL02-C5N-UV08/02-Views/VL02-UV08-overview.png)
+
+[前视角](release/VL02-C5N-UV08/02-Views/VL02-UV08-front.png) · [后视角](release/VL02-C5N-UV08/02-Views/VL02-UV08-rear.png) · [右侧正视](release/VL02-C5N-UV08/02-Views/VL02-UV08-side.png)
+
+## UV08 印刷工程图
+
+底壳前、后、右三面印单色白墨。右侧图文总宽 138 mm，左右各留 15 mm，中心线距底边 20 mm。图文已经转曲，按 1∶1 印刷，仅实填 `UV_WHITE` 封闭轮廓，字内孔露底。参考图层不印。
+
+[三页定位图 PDF](release/VL02-C5N-UV08/01-UV08/VL02-UV08-Drawings.pdf) · [三面合图 DXF](release/VL02-C5N-UV08/01-UV08/VL02-UV08-FRS.dxf) · [三面合图 DWG](release/VL02-C5N-UV08/01-UV08/VL02-UV08-FRS.dwg) · [分面图纸](release/VL02-C5N-UV08/01-UV08/Separate)
+
+## CNC 试制文件
+
+[分件上传说明](manufacturing/VL02-C5N-UV08/00-上传说明.txt) · [浏览全部零件](manufacturing/VL02-C5N-UV08)
+
+每台各 1 件。每件单独上传 STP 和对应的 PDF，DWG 供编辑或备用。底壳追加一份 UV 三面合图，DXF 与 DWG 二选一。机械图号沿用 DC02-C5N，螺纹与公差以各零件图为准。
+
+| 零件 | STP | 单页工程图 | 表面处理 |
+| --- | --- | --- | --- |
+| 底壳 | [Hull](manufacturing/VL02-C5N-UV08/01-Hull/DC02-C5N-Hull.stp) | [PDF](manufacturing/VL02-C5N-UV08/01-Hull/DC02-C5N-Hull.pdf) · [DWG](manufacturing/VL02-C5N-UV08/01-Hull/DC02-C5N-Hull.dwg) | 喷砂、哑黑普通阳极氧化、封孔后印白墨 |
+| 分体散热上盖 | [Lid](manufacturing/VL02-C5N-UV08/02-Lid/DC02-C5N-Lid.stp) | [PDF](manufacturing/VL02-C5N-UV08/02-Lid/DC02-C5N-Lid.pdf) · [DWG](manufacturing/VL02-C5N-UV08/02-Lid/DC02-C5N-Lid.dwg) | 石墨灰普通阳极氧化，不印刷 |
+| 独立导热块 | [Block](manufacturing/VL02-C5N-UV08/03-Block/DC02-C5N-Block.stp) | [PDF](manufacturing/VL02-C5N-UV08/03-Block/DC02-C5N-Block.pdf) · [DWG](manufacturing/VL02-C5N-UV08/03-Block/DC02-C5N-Block.dwg) | 机加工本色，不氧化、不打标 |
+
+## 版本与验证
+
+版本标记为 `VL02-C5N-UV08`。解压完整资料包后，在本地打开 `00-打开资料.html` 可浏览效果图和图纸。文件已做数字校验。实物配合、小字清晰度、白墨附着和定位精度仍待首件验证。
+
+[UV08 校验值](release/VL02-C5N-UV08/SHA256SUMS.txt) · [机械加工文件校验值](manufacturing/VL02-C5N-UV08/SHA256SUMS.txt) · [仓库交付件校验值](SHA256SUMS.txt) · [核验记录](release/VL02-C5N-UV08/04-Review)
+
+本次仅更新工程图、整机效果图和 CNC 加工资料。下方归档中的四灯板、导光柱、原 BOM 及旧版图纸仅供追溯，请勿与本版五灯窗底壳混用。
+
+<details>
+<summary>历史交付记录 · UV04 及更早版本</summary>
+
+## 历史交付记录 · 双镜通 TwinLink DC-02
+
+**本节归档 UV 04 白字标识和 E2N-PL-M2 分体散热外壳，配 P1R1 电源板和 L1R1 指示灯板。**
 
 [下载 UV 04 完整加工包](manufacturing/TwinLink-DC02-M2-UV04.zip) · [三页工程图 PDF](manufacturing/TwinLink-DC02-M2-UV04/TwinLink-DC02-UV04-Drawings.pdf) · [提交说明](manufacturing/TwinLink-DC02-M2-UV04/00-提交说明.txt) · [浏览全部文件](manufacturing/TwinLink-DC02-M2-UV04)
 
@@ -65,7 +104,7 @@
 | 修改单件 | [5 个零件的 SolidCraft 源模型](release/DC02-E2N-PL-M2-CAD) 含底壳、分体上盖、独立导热块、密封平垫和导光柱 |
 | 另行配套 | [黑色硅胶平垫](manufacturing/DC02-E2N-PL-M2/03-Seal) 1 件，按 DXF 刀切。[透明 PMMA 导光柱](manufacturing/DC02-E2N-PL-M2/04-Guide) 4 根，按图抛光两端 |
 
-装配和验收可参考 [M2 说明](manufacturing/DC02-E2N-PL-M2/00-先读我.txt)。其中的上传步骤对应旧包，当前铝件加工请使用本页上方的 UV 04 配套单件加工包。整机和上盖分总成仅供装配核对，禁止当作单件加工。底壳、密封平垫和导光柱沿用 M1 图号。已有合格底壳时只需更新上盖和导热块两件铝件。
+装配和验收可参考 [M2 说明](manufacturing/DC02-E2N-PL-M2/00-先读我.txt)。其中的上传步骤对应旧包，复刻历史版本时请使用 UV 04 对应的配套单件加工包。整机和上盖分总成仅供装配核对，禁止当作单件加工。底壳、密封平垫和导光柱沿用 M1 图号。已有合格底壳时只需更新上盖和导热块两件铝件。
 
 ## 电路板
 
@@ -82,6 +121,8 @@ P1R1 的设计目标为 24 V 输入、5 V / 5 A 输出，带按键开关机功�
 
 ## 版本与校验
 
-当前白字版标签为 `TwinLink-DC02-M2-UV04`。此前的一件一图版见 [E2N-PL-M2-CNC-1S](https://github.com/tangjkd927-byte/DC02-LubanCat4/tree/E2N-PL-M2-CNC-1S)。上一版分体外壳和多页图纸见 [E2N-PL-M2](https://github.com/tangjkd927-byte/DC02-LubanCat4/tree/E2N-PL-M2)。旧版一体上盖和原 BOM 留作历史比对，见 [E2N-PL-R1](https://github.com/tangjkd927-byte/DC02-LubanCat4/tree/E2N-PL-R1)。本次未改变两块板的 R1 生产文件。
+历史白字版标签为 `TwinLink-DC02-M2-UV04`。此前的一件一图版见 [E2N-PL-M2-CNC-1S](https://github.com/tangjkd927-byte/DC02-LubanCat4/tree/E2N-PL-M2-CNC-1S)。上一版分体外壳和多页图纸见 [E2N-PL-M2](https://github.com/tangjkd927-byte/DC02-LubanCat4/tree/E2N-PL-M2)。旧版一体上盖和原 BOM 留作历史比对，见 [E2N-PL-R1](https://github.com/tangjkd927-byte/DC02-LubanCat4/tree/E2N-PL-R1)。本次未改变两块板的 R1 生产文件。
 
 [UV 04 文件逐项校验值](manufacturing/TwinLink-DC02-M2-UV04/SHA256SUMS.txt) · [交付件 SHA-256](SHA256SUMS.txt) · [M2 机械文件逐项校验值](manufacturing/DC02-E2N-PL-M2/SHA256SUMS.txt) · [电路板文件逐项校验值](manufacturing/DC02-PL-R1/SHA256SUMS.txt)
+
+</details>
