@@ -10,10 +10,21 @@
 !/release/DC02-E2N-PL-整机BOM.xlsx
 !/release/DC02-E2N-PL-采购链接与单台成本.xlsx
 !/release/overview.png
+!/release/DC02-E2N-PL-M2-整机BOM.xlsx
+!/release/DC02-E2N-PL-M2-采购链接与单台成本.xlsx
+!/release/DC02-E2N-PL-M2-CAD/
+/release/DC02-E2N-PL-M2-CAD/*
+!/release/DC02-E2N-PL-M2-CAD/DC02-M1-Guide.sc
+!/release/DC02-E2N-PL-M2-CAD/DC02-M1-Hull.sc
+!/release/DC02-E2N-PL-M2-CAD/DC02-M1-Seal.sc
+!/release/DC02-E2N-PL-M2-CAD/DC02-M2-Block.sc
+!/release/DC02-E2N-PL-M2-CAD/DC02-M2-Lid.sc
 !/manufacturing/
 /manufacturing/*
 !/manufacturing/DC02-PL-R1-首件生产包.zip
 !/manufacturing/DC02-PL-R1/
+!/manufacturing/DC02-E2N-PL-M2-分体上盖机械加工包.zip
+!/manufacturing/DC02-E2N-PL-M2/
 
 # 编辑器和 EDA 临时文件
 **/__pycache__/

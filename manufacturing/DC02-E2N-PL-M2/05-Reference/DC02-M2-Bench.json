@@ -1,0 +1,1153 @@
+[
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "PCB_X",
+      "expression": "9 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "PCB_Y",
+      "expression": "58 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Post_h",
+      "expression": "8 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Chip_height",
+      "expression": "4.4 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Pad_gap",
+      "expression": "1.2 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Chip_X",
+      "expression": "29.5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Chip_Y",
+      "expression": "60 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Fin_height",
+      "expression": "10 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Fin_width",
+      "expression": "1.1 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Port_pitch",
+      "expression": "38 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Rear_X",
+      "expression": "80 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Rear_Z",
+      "expression": "20 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Port_Z",
+      "expression": "20 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Button_X",
+      "expression": "25 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Button_bore",
+      "expression": "12.2 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Lens_X",
+      "expression": "86 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Lens_bore",
+      "expression": "3.2 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Bore_USB",
+      "expression": "24 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Bore_IO",
+      "expression": "24 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Flange_pitch",
+      "expression": "26 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Flange_hole",
+      "expression": "3.2 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Base_skin",
+      "expression": "1.6 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Side_skin",
+      "expression": "2.5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Web_width",
+      "expression": "2.5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Web_top",
+      "expression": "6 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Guard_fin",
+      "expression": "1.6 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Boss_radius",
+      "expression": "2.9 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "End_min",
+      "expression": "2.5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "End_radius",
+      "expression": "3.2 mm"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        0,
+        0,
+        41
+      ],
+      "length": 106,
+      "width": 168,
+      "height": 3,
+      "operation": "new",
+      "name": "Lid",
+      "body_name": "Lid"
+    }
+  },
+  {
+    "command": "solid.fillet",
+    "params": {
+      "body": "Lid",
+      "name": "Lid outer R8",
+      "edges": [
+        [
+          0,
+          0,
+          42.5
+        ],
+        [
+          106,
+          0,
+          42.5
+        ],
+        [
+          0,
+          168,
+          42.5
+        ],
+        [
+          106,
+          168,
+          42.5
+        ]
+      ],
+      "radius": 8
+    }
+  },
+  {
+    "command": "solid.chamfer",
+    "params": {
+      "body": "Lid",
+      "name": "Lid rim",
+      "edges": [
+        [
+          0,
+          84,
+          44
+        ]
+      ],
+      "distance": 0.45
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "base": [
+        4.5,
+        4.5,
+        41
+      ],
+      "diameter": 3.0,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "cut",
+      "name": "Lid M2.5 clearance 1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "base": [
+        44,
+        3,
+        41
+      ],
+      "diameter": 3.0,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "cut",
+      "name": "Lid M2.5 clearance 2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "base": [
+        101.5,
+        4.5,
+        41
+      ],
+      "diameter": 3.0,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "cut",
+      "name": "Lid M2.5 clearance 3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "base": [
+        3,
+        56,
+        41
+      ],
+      "diameter": 3.0,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "cut",
+      "name": "Lid M2.5 clearance 4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "base": [
+        103,
+        56,
+        41
+      ],
+      "diameter": 3.0,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "cut",
+      "name": "Lid M2.5 clearance 5"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "base": [
+        3,
+        112,
+        41
+      ],
+      "diameter": 3.0,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "cut",
+      "name": "Lid M2.5 clearance 6"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "base": [
+        103,
+        112,
+        41
+      ],
+      "diameter": 3.0,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "cut",
+      "name": "Lid M2.5 clearance 7"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "base": [
+        4.5,
+        163.5,
+        41
+      ],
+      "diameter": 3.0,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "cut",
+      "name": "Lid M2.5 clearance 8"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "base": [
+        50,
+        165,
+        41
+      ],
+      "diameter": 3.0,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "cut",
+      "name": "Lid M2.5 clearance 9"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "base": [
+        101.5,
+        163.5,
+        41
+      ],
+      "diameter": 3.0,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "cut",
+      "name": "Lid M2.5 clearance 10"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "Fin_length",
+      "expression": "142 mm"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "7.5 mm - Guard_fin/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Guard_fin",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Guard fin 1"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "13.1 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 2"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "18.7 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 3"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "24.3 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 4"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "29.9 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 5"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "35.5 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 6"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "41.5 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 7"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "47.25 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 8"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "53 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 9"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "58.75 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 10"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "64.5 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 11"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "70.5 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 12"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "76.1 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 13"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "81.7 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 14"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "87.3 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 15"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "92.9 mm - Fin_width/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Fin_width",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Cooling fin 16"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        "98.5 mm - Guard_fin/2",
+        "(168 mm - Fin_length) / 2",
+        44
+      ],
+      "length": "Guard_fin",
+      "width": "Fin_length",
+      "height": "Fin_height",
+      "operation": "join",
+      "name": "Guard fin 17"
+    }
+  },
+  {
+    "command": "solid.chamfer",
+    "params": {
+      "body": "Lid",
+      "name": "Fin bevels",
+      "edges": [
+        [
+          6.7,
+          84,
+          54
+        ],
+        [
+          8.3,
+          84,
+          54
+        ],
+        [
+          12.55,
+          84,
+          54
+        ],
+        [
+          13.65,
+          84,
+          54
+        ],
+        [
+          18.15,
+          84,
+          54
+        ],
+        [
+          19.25,
+          84,
+          54
+        ],
+        [
+          23.75,
+          84,
+          54
+        ],
+        [
+          24.85,
+          84,
+          54
+        ],
+        [
+          29.35,
+          84,
+          54
+        ],
+        [
+          30.45,
+          84,
+          54
+        ],
+        [
+          34.95,
+          84,
+          54
+        ],
+        [
+          36.05,
+          84,
+          54
+        ],
+        [
+          40.95,
+          84,
+          54
+        ],
+        [
+          42.05,
+          84,
+          54
+        ],
+        [
+          46.7,
+          84,
+          54
+        ],
+        [
+          47.8,
+          84,
+          54
+        ],
+        [
+          52.45,
+          84,
+          54
+        ],
+        [
+          53.55,
+          84,
+          54
+        ],
+        [
+          58.2,
+          84,
+          54
+        ],
+        [
+          59.3,
+          84,
+          54
+        ],
+        [
+          63.95,
+          84,
+          54
+        ],
+        [
+          65.05,
+          84,
+          54
+        ],
+        [
+          69.95,
+          84,
+          54
+        ],
+        [
+          71.05,
+          84,
+          54
+        ],
+        [
+          75.55,
+          84,
+          54
+        ],
+        [
+          76.65,
+          84,
+          54
+        ],
+        [
+          81.15,
+          84,
+          54
+        ],
+        [
+          82.25,
+          84,
+          54
+        ],
+        [
+          86.75,
+          84,
+          54
+        ],
+        [
+          87.85,
+          84,
+          54
+        ],
+        [
+          92.35,
+          84,
+          54
+        ],
+        [
+          93.45,
+          84,
+          54
+        ],
+        [
+          97.7,
+          84,
+          54
+        ],
+        [
+          99.3,
+          84,
+          54
+        ]
+      ],
+      "distance": 0.2
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Heat transfer clearance 1",
+      "base": [
+        38.5,
+        113.5,
+        44
+      ],
+      "diameter": 2.4,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "operation": "cut",
+      "targets": [
+        "Lid"
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Heat transfer clearance 2",
+      "base": [
+        38.5,
+        122.5,
+        44
+      ],
+      "diameter": 2.4,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "operation": "cut",
+      "targets": [
+        "Lid"
+      ]
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "name": "Block",
+      "body_name": "Block",
+      "corner": [
+        30.5,
+        110,
+        16.6
+      ],
+      "length": 16,
+      "width": 16,
+      "height": 24.4,
+      "operation": "new"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "M2x0.4 pilot 1",
+      "base": [
+        38.5,
+        113.5,
+        41
+      ],
+      "diameter": 1.6,
+      "height": 7,
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "operation": "cut",
+      "targets": [
+        "Block"
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "M2x0.4 pilot 2",
+      "base": [
+        38.5,
+        122.5,
+        41
+      ],
+      "diameter": 1.6,
+      "height": 7,
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "operation": "cut",
+      "targets": [
+        "Block"
+      ]
+    }
+  },
+  {
+    "command": "material.create",
+    "params": {
+      "name": "6061-T6 Al - nominal",
+      "density_g_cm3": 2.7,
+      "color": "#495868",
+      "pbr": {
+        "metallic": 0.55,
+        "roughness": 0.42,
+        "dielectric_ior": 1.5
+      }
+    }
+  },
+  {
+    "command": "material.assign",
+    "params": {
+      "bodies": [
+        "Lid",
+        "Block"
+      ],
+      "material": "6061-T6 Al - nominal"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "SHCS-M2x8-1",
+      "base": [
+        38.5,
+        113.5,
+        44
+      ],
+      "diameter": 3.8,
+      "height": 2,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "new",
+      "body_name": "SHCS-M2x8-1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "SHCS-M2x8-1 shank",
+      "base": [
+        38.5,
+        113.5,
+        41
+      ],
+      "diameter": 2,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "join",
+      "targets": [
+        "SHCS-M2x8-1"
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "SHCS-M2x8-1 thread core",
+      "base": [
+        38.5,
+        113.5,
+        36
+      ],
+      "diameter": 1.6,
+      "height": 5,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "join",
+      "targets": [
+        "SHCS-M2x8-1"
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "SHCS-M2x8-2",
+      "base": [
+        38.5,
+        122.5,
+        44
+      ],
+      "diameter": 3.8,
+      "height": 2,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "new",
+      "body_name": "SHCS-M2x8-2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "SHCS-M2x8-2 shank",
+      "base": [
+        38.5,
+        122.5,
+        41
+      ],
+      "diameter": 2,
+      "height": 3,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "join",
+      "targets": [
+        "SHCS-M2x8-2"
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "SHCS-M2x8-2 thread core",
+      "base": [
+        38.5,
+        122.5,
+        36
+      ],
+      "diameter": 1.6,
+      "height": 5,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "operation": "join",
+      "targets": [
+        "SHCS-M2x8-2"
+      ]
+    }
+  }
+]
