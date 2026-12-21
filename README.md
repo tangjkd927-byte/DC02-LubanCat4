@@ -1,22 +1,40 @@
-# DC02 双路 USB 摄像头网络转换盒
+# 双镜通 TwinLink DC-02 · 双路 USB 摄像头网络转换盒
 
-**当前首件版为 E2N-PL-M2 分体散热外壳，配 P1R1 电源板和 L1R1 指示灯板。**
+**当前首件版采用 UV 04 白字标识和 E2N-PL-M2 分体散热外壳，配 P1R1 电源板和 L1R1 指示灯板。**
+
+[下载 UV 04 完整加工包](manufacturing/TwinLink-DC02-M2-UV04.zip) · [三页工程图 PDF](manufacturing/TwinLink-DC02-M2-UV04/TwinLink-DC02-UV04-Drawings.pdf) · [提交说明](manufacturing/TwinLink-DC02-M2-UV04/00-提交说明.txt) · [浏览全部文件](manufacturing/TwinLink-DC02-M2-UV04)
+
+![双镜通 TwinLink DC-02，前端双 USB 座和右侧白色标识](manufacturing/TwinLink-DC02-M2-UV04/03-Preview/TwinLink-DC02-Front.png)
+
+[前侧效果图](manufacturing/TwinLink-DC02-M2-UV04/03-Preview/TwinLink-DC02-Front.png) · [右侧效果图](manufacturing/TwinLink-DC02-M2-UV04/03-Preview/TwinLink-DC02-Right.png) · [后侧效果图](manufacturing/TwinLink-DC02-M2-UV04/03-Preview/TwinLink-DC02-Rear.png) · [矢量标识](manufacturing/TwinLink-DC02-M2-UV04/04-Logo)
 
 鲁班猫 4-V1 通过前面板的两个 USB 接头连接摄像头，后面板 10 芯座连接网络和独立 24 V 电源。电脑端用于同时查看和录像。实物装配、带载温升、密封和双路 1080p30 仍需首件验证。
 
-[整机 BOM](release/DC02-E2N-PL-M2-整机BOM.xlsx) · [采购与成本表](release/DC02-E2N-PL-M2-采购链接与单台成本.xlsx) · [CNC 一件一图总包](manufacturing/DC02-E2N-PL-M2-CNC-1S.zip) · [整机 STEP](manufacturing/DC02-E2N-PL-M2/05-Reference/DC02-M2-Assembly.step) · [装配剖面图](manufacturing/DC02-E2N-PL-M2/05-Reference/DC02-M2-Bench.pdf)
+[整机 BOM](release/DC02-E2N-PL-M2-整机BOM.xlsx) · [采购与成本表](release/DC02-E2N-PL-M2-采购链接与单台成本.xlsx) · [整机 STEP](manufacturing/DC02-E2N-PL-M2/05-Reference/DC02-M2-Assembly.step) · [装配剖面图](manufacturing/DC02-E2N-PL-M2/05-Reference/DC02-M2-Bench.pdf)
 
-## CNC 一件一图版
+## UV 04 白字工程图
 
-[下载全部 3 件的 STP、PDF 和 DWG](manufacturing/DC02-E2N-PL-M2-CNC-1S.zip) · [浏览全部文件](manufacturing/DC02-E2N-PL-M2-CNC-1S)
+只在底壳的前端、后端和右侧印刷。底壳选喷砂、黑色哑光普通阳极氧化，封孔后印单色不透明白墨。只取 `UV_WHITE` 图层的封闭轮廓，字内孔留黑。图中的深色背景、灰色孔位、尺寸和说明均不印。
 
-每个零件各有一张 A3 图纸。总包平铺 9 个文件，分件询价时可直接使用下表中的单件 ZIP，每个 ZIP 只含同名的 STP、单页 PDF 和 DWG。
+三面一起印时，在 UV 图纸栏选 [FRS 三面合图 DXF](manufacturing/TwinLink-DC02-M2-UV04/01-UV/TwinLink-DC02-UV04-FRS.dxf) 或 [同版 DWG](manufacturing/TwinLink-DC02-M2-UV04/01-UV/TwinLink-DC02-UV04-FRS.dwg) 中的一份。若加工方要求分面交图，可选用下表中的文件，避免重复提交。
 
-| 零件 | 每台数量 | 图纸与模型 | 单件加工包 | 孔加工 |
-| --- | ---: | --- | --- | --- |
-| 底壳 | 1 | [PDF](manufacturing/DC02-E2N-PL-M2-CNC-1S/DC02-M1-Hull.pdf) · [DWG](manufacturing/DC02-E2N-PL-M2-CNC-1S/DC02-M1-Hull.dwg) · [STP](manufacturing/DC02-E2N-PL-M2-CNC-1S/DC02-M1-Hull.stp) | [DC02-M1-Hull.zip](manufacturing/DC02-E2N-PL-M2-CNC-1S/00-CNC/DC02-M1-Hull.zip) | 24 处攻牙，其中前壁 2 处 M2 通牙 |
-| 分体散热上盖 | 1 | [PDF](manufacturing/DC02-E2N-PL-M2-CNC-1S/DC02-M2-Lid.pdf) · [DWG](manufacturing/DC02-E2N-PL-M2-CNC-1S/DC02-M2-Lid.dwg) · [STP](manufacturing/DC02-E2N-PL-M2-CNC-1S/DC02-M2-Lid.stp) | [DC02-M2-Lid.zip](manufacturing/DC02-E2N-PL-M2-CNC-1S/00-CNC/DC02-M2-Lid.zip) | 12 个光孔，不攻牙 |
-| 独立导热块 | 1 | [PDF](manufacturing/DC02-E2N-PL-M2-CNC-1S/DC02-M2-Block.pdf) · [DWG](manufacturing/DC02-E2N-PL-M2-CNC-1S/DC02-M2-Block.dwg) · [STP](manufacturing/DC02-E2N-PL-M2-CNC-1S/DC02-M2-Block.stp) | [DC02-M2-Block.zip](manufacturing/DC02-E2N-PL-M2-CNC-1S/00-CNC/DC02-M2-Block.zip) | 2 处 M2 盲牙，有效牙深 ≥5.5 mm |
+| 外侧正视 | 白墨位置 | 1∶1 图纸 |
+| --- | --- | --- |
+| 右侧面 | [公司图标、双镜通 TwinLink 和 DC-02](manufacturing/TwinLink-DC02-M2-UV04/03-Preview/TwinLink-DC02-UV04-SIDE.png) | [DWG](manufacturing/TwinLink-DC02-M2-UV04/02-Separate/TwinLink-DC02-UV04-SIDE.dwg) · [DXF](manufacturing/TwinLink-DC02-M2-UV04/02-Separate/TwinLink-DC02-UV04-SIDE.dxf) |
+| 前端面 | [CAM 01、CAM 02 与四个灯名](manufacturing/TwinLink-DC02-M2-UV04/03-Preview/TwinLink-DC02-UV04-FRONT.png) | [DWG](manufacturing/TwinLink-DC02-M2-UV04/02-Separate/TwinLink-DC02-UV04-FRONT.dwg) · [DXF](manufacturing/TwinLink-DC02-M2-UV04/02-Separate/TwinLink-DC02-UV04-FRONT.dxf) |
+| 后端面 | [电源与网络混合座、开关](manufacturing/TwinLink-DC02-M2-UV04/03-Preview/TwinLink-DC02-UV04-REAR.png) | [DWG](manufacturing/TwinLink-DC02-M2-UV04/02-Separate/TwinLink-DC02-UV04-REAR.dwg) · [DXF](manufacturing/TwinLink-DC02-M2-UV04/02-Separate/TwinLink-DC02-UV04-REAR.dxf) |
+
+校样 PDF 按 A5 横向、100% 实际大小打印。首件请确认白墨附着、细字和图案对位，装上法兰、密封垫与导光柱后检查遮挡。
+
+## 配套 CNC 单件加工包
+
+每台各需一件。每个 ZIP 内含同名 STP、单页 A3 零件图 PDF 和 DWG。底壳图已注明按确认的 UV 图印白墨，请使用下表中的底壳包，避免与旧版本的端面标记要求冲突。上盖和导热块不做 UV 印刷。
+
+| 零件 | 单件加工包 | 孔加工 |
+| --- | --- | --- |
+| 底壳 | [DC02-M1-Hull.zip](manufacturing/TwinLink-DC02-M2-UV04/00-CNC/DC02-M1-Hull.zip) | 24 处攻牙，其中前壁 2 处 M2 通牙 |
+| 分体散热上盖 | [DC02-M2-Lid.zip](manufacturing/TwinLink-DC02-M2-UV04/00-CNC/DC02-M2-Lid.zip) | 12 个光孔，不攻牙 |
+| 独立导热块 | [DC02-M2-Block.zip](manufacturing/TwinLink-DC02-M2-UV04/00-CNC/DC02-M2-Block.zip) | 2 处 M2 盲牙，有效牙深 ≥5.5 mm |
 
 底壳沿用 M1 图号。三件铝件的模型与 M2 版一致。螺纹规格、有效牙深和底孔深度见各视图引线，STP 仅表示螺纹底孔。DWG 标注由可编辑的图元和文字组成，修改几何后需同步检查标注。
 
@@ -47,7 +65,7 @@
 | 修改单件 | [5 个零件的 SolidCraft 源模型](release/DC02-E2N-PL-M2-CAD) 含底壳、分体上盖、独立导热块、密封平垫和导光柱 |
 | 另行配套 | [黑色硅胶平垫](manufacturing/DC02-E2N-PL-M2/03-Seal) 1 件，按 DXF 刀切。[透明 PMMA 导光柱](manufacturing/DC02-E2N-PL-M2/04-Guide) 4 根，按图抛光两端 |
 
-装配和验收可参考 [M2 说明](manufacturing/DC02-E2N-PL-M2/00-先读我.txt)。其中的上传步骤对应旧包，当前铝件加工请使用本页上方的一件一图版。整机和上盖分总成仅供装配核对，禁止当作单件加工。底壳、密封平垫和导光柱沿用 M1 图号。已有合格底壳时只需更新上盖和导热块两件铝件。
+装配和验收可参考 [M2 说明](manufacturing/DC02-E2N-PL-M2/00-先读我.txt)。其中的上传步骤对应旧包，当前铝件加工请使用本页上方的 UV 04 配套单件加工包。整机和上盖分总成仅供装配核对，禁止当作单件加工。底壳、密封平垫和导光柱沿用 M1 图号。已有合格底壳时只需更新上盖和导热块两件铝件。
 
 ## 电路板
 
@@ -64,6 +82,6 @@ P1R1 的设计目标为 24 V 输入、5 V / 5 A 输出，带按键开关机功�
 
 ## 版本与校验
 
-当前加工图标签为 `E2N-PL-M2-CNC-1S`。上一版分体外壳和多页图纸见 [E2N-PL-M2](https://github.com/tangjkd927-byte/DC02-LubanCat4/tree/E2N-PL-M2)。旧版一体上盖和原 BOM 留作历史比对，见 [E2N-PL-R1](https://github.com/tangjkd927-byte/DC02-LubanCat4/tree/E2N-PL-R1)。本次未改变两块板的 R1 生产文件。
+当前白字版标签为 `TwinLink-DC02-M2-UV04`。此前的一件一图版见 [E2N-PL-M2-CNC-1S](https://github.com/tangjkd927-byte/DC02-LubanCat4/tree/E2N-PL-M2-CNC-1S)。上一版分体外壳和多页图纸见 [E2N-PL-M2](https://github.com/tangjkd927-byte/DC02-LubanCat4/tree/E2N-PL-M2)。旧版一体上盖和原 BOM 留作历史比对，见 [E2N-PL-R1](https://github.com/tangjkd927-byte/DC02-LubanCat4/tree/E2N-PL-R1)。本次未改变两块板的 R1 生产文件。
 
-[一件一图及其他交付件 SHA-256](SHA256SUMS.txt) · [M2 机械文件逐项校验值](manufacturing/DC02-E2N-PL-M2/SHA256SUMS.txt) · [电路板文件逐项校验值](manufacturing/DC02-PL-R1/SHA256SUMS.txt)
+[UV 04 文件逐项校验值](manufacturing/TwinLink-DC02-M2-UV04/SHA256SUMS.txt) · [交付件 SHA-256](SHA256SUMS.txt) · [M2 机械文件逐项校验值](manufacturing/DC02-E2N-PL-M2/SHA256SUMS.txt) · [电路板文件逐项校验值](manufacturing/DC02-PL-R1/SHA256SUMS.txt)
