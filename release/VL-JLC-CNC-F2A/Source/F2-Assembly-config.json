@@ -1,0 +1,14 @@
+{
+  "VL01": "Complete as native",
+  "VL02": "156 native + 12 unmodified BH1 wire envelopes in STEP",
+  "VL03W": "AUTO and MAX. R5 with F2 Hull, Rear-* translated by -1 mm along X, LAN and INP/INN adjusted.",
+  "model_units": "mm",
+  "production": [
+    "VL01",
+    "VL02",
+    "VL03W-AUTO"
+  ],
+  "only_for_check": [
+    "VL03W-MAX"
+  ]
+}

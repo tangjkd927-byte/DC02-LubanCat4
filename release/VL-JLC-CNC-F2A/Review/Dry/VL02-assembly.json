@@ -1,0 +1,49 @@
+{
+  "assembly": "VL02-F2-Assembly.step",
+  "sha256": "810182cf43310d879a6b0d2a4fc9637619975a25ab63ff798ad461251d2b3ea6",
+  "bodies": 168,
+  "invalid": [],
+  "total_pairs": 14028,
+  "bbox_overlap": 489,
+  "excluded_neighboring_wire": 0,
+  "boolean_tests": 489,
+  "failures": [],
+  "intersections": [
+    [
+      "L1 loom 6c",
+      "W12",
+      0.2230113
+    ],
+    [
+      "L1 loom 6c",
+      "W13",
+      0.2786485
+    ],
+    [
+      "L1 loom 6c",
+      "W14",
+      0.0806657
+    ],
+    [
+      "L1 loom 6c",
+      "W20",
+      0.0033053
+    ],
+    [
+      "W14",
+      "W18",
+      0.0021256
+    ],
+    [
+      "W14",
+      "W19",
+      0.1032606
+    ],
+    [
+      "W18",
+      "W19",
+      0.1359685
+    ]
+  ],
+  "tolerance_mm3": 1e-06
+}

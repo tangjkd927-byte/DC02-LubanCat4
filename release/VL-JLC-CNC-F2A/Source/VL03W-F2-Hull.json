@@ -1,0 +1,2285 @@
+{
+  "commands": [
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          0,
+          0,
+          0
+        ],
+        "length": 106,
+        "width": 168,
+        "height": 40,
+        "operation": "new",
+        "body_name": "Hull",
+        "name": "Hull blank"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "edges": [
+          [
+            0,
+            0,
+            20.0
+          ],
+          [
+            106,
+            0,
+            20.0
+          ]
+        ],
+        "radius": 8,
+        "body": "Hull",
+        "name": "Hull front outside R8"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "edges": [
+          [
+            0,
+            168,
+            20.0
+          ],
+          [
+            106,
+            168,
+            20.0
+          ]
+        ],
+        "radius": 6.5,
+        "body": "Hull",
+        "name": "Hull rear outside R6.50"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          7.5,
+          7.5,
+          4
+        ],
+        "length": 91,
+        "width": 153,
+        "height": 38,
+        "operation": "new",
+        "body_name": "Cavity",
+        "name": "Cavity blank"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "edges": [
+          [
+            7.5,
+            7.5,
+            23.0
+          ],
+          [
+            7.5,
+            160.5,
+            23.0
+          ],
+          [
+            98.5,
+            7.5,
+            23.0
+          ],
+          [
+            98.5,
+            160.5,
+            23.0
+          ]
+        ],
+        "radius": 4.25,
+        "body": "Cavity",
+        "name": "Cavity corners"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          2.8,
+          68.24,
+          3
+        ],
+        "diameter": 10.4,
+        "height": 40,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Pillar 1 relief",
+        "operation": "cut",
+        "targets": [
+          "Cavity"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          103.2,
+          99.76,
+          3
+        ],
+        "diameter": 10.4,
+        "height": 40,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Pillar 2 relief",
+        "operation": "cut",
+        "targets": [
+          "Cavity"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          103.2,
+          68.24,
+          3
+        ],
+        "diameter": 10.4,
+        "height": 40,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Pillar 3 relief",
+        "operation": "cut",
+        "targets": [
+          "Cavity"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          2.8,
+          99.76,
+          3
+        ],
+        "diameter": 10.4,
+        "height": 40,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Pillar 4 relief",
+        "operation": "cut",
+        "targets": [
+          "Cavity"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          38.0,
+          2.8,
+          3
+        ],
+        "diameter": 10.4,
+        "height": 40,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Pillar 5 relief",
+        "operation": "cut",
+        "targets": [
+          "Cavity"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          68.0,
+          2.8,
+          3
+        ],
+        "diameter": 10.4,
+        "height": 40,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Pillar 7 relief",
+        "operation": "cut",
+        "targets": [
+          "Cavity"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          33.0,
+          165.2,
+          3
+        ],
+        "diameter": 10.4,
+        "height": 40,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Pillar 8 relief",
+        "operation": "cut",
+        "targets": [
+          "Cavity"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          2.8,
+          36.72,
+          3
+        ],
+        "diameter": 10.4,
+        "height": 40,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Pillar 9 relief",
+        "operation": "cut",
+        "targets": [
+          "Cavity"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          103.2,
+          131.28,
+          3
+        ],
+        "diameter": 10.4,
+        "height": 40,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Pillar 10 relief",
+        "operation": "cut",
+        "targets": [
+          "Cavity"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          103.2,
+          36.72,
+          3
+        ],
+        "diameter": 10.4,
+        "height": 40,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Pillar 11 relief",
+        "operation": "cut",
+        "targets": [
+          "Cavity"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          2.8,
+          131.28,
+          3
+        ],
+        "diameter": 10.4,
+        "height": 40,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Pillar 12 relief",
+        "operation": "cut",
+        "targets": [
+          "Cavity"
+        ]
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "edges": [
+          [
+            7.5,
+            66.0151404538713,
+            20
+          ],
+          [
+            7.5,
+            70.4648595461287,
+            20
+          ],
+          [
+            98.5,
+            97.5351404538713,
+            20
+          ],
+          [
+            98.5,
+            101.9848595461287,
+            20
+          ],
+          [
+            98.5,
+            66.0151404538713,
+            20
+          ],
+          [
+            98.5,
+            70.4648595461287,
+            20
+          ],
+          [
+            7.5,
+            97.5351404538713,
+            20
+          ],
+          [
+            7.5,
+            101.9848595461287,
+            20
+          ],
+          [
+            35.7751404538713,
+            7.5,
+            20
+          ],
+          [
+            40.2248595461287,
+            7.5,
+            20
+          ],
+          [
+            65.7751404538713,
+            7.5,
+            20
+          ],
+          [
+            70.2248595461287,
+            7.5,
+            20
+          ],
+          [
+            30.775140453871302,
+            160.5,
+            20
+          ],
+          [
+            35.2248595461287,
+            160.5,
+            20
+          ],
+          [
+            7.5,
+            34.4951404538713,
+            20
+          ],
+          [
+            7.5,
+            38.9448595461287,
+            20
+          ],
+          [
+            98.5,
+            129.0551404538713,
+            20
+          ],
+          [
+            98.5,
+            133.5048595461287,
+            20
+          ],
+          [
+            98.5,
+            34.4951404538713,
+            20
+          ],
+          [
+            98.5,
+            38.9448595461287,
+            20
+          ],
+          [
+            7.5,
+            129.0551404538713,
+            20
+          ],
+          [
+            7.5,
+            133.5048595461287,
+            20
+          ]
+        ],
+        "radius": 4.25,
+        "body": "Cavity",
+        "name": "Pillar transition R4.25"
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Hull",
+        "tools": [
+          "Cavity"
+        ],
+        "operation": "cut",
+        "name": "Full depth pocket"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          4.825,
+          4.825,
+          38.84
+        ],
+        "length": 96.35,
+        "width": 158.35,
+        "height": 2.16,
+        "operation": "new",
+        "body_name": "SealOuter",
+        "name": "SealOuter blank"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "edges": [
+          [
+            4.825,
+            4.825,
+            39.92
+          ],
+          [
+            4.825,
+            163.17499999999998,
+            39.92
+          ],
+          [
+            101.175,
+            4.825,
+            39.92
+          ],
+          [
+            101.175,
+            163.17499999999998,
+            39.92
+          ]
+        ],
+        "radius": 6.925,
+        "body": "SealOuter",
+        "name": "SealOuter corners"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          6.875,
+          6.875,
+          38
+        ],
+        "length": 92.25,
+        "width": 154.25,
+        "height": 4,
+        "operation": "new",
+        "body_name": "SealInner",
+        "name": "SealInner blank"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "edges": [
+          [
+            6.875,
+            6.875,
+            40.0
+          ],
+          [
+            6.875,
+            161.125,
+            40.0
+          ],
+          [
+            99.125,
+            6.875,
+            40.0
+          ],
+          [
+            99.125,
+            161.125,
+            40.0
+          ]
+        ],
+        "radius": 4.875,
+        "body": "SealInner",
+        "name": "SealInner corners"
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "SealOuter",
+        "tools": [
+          "SealInner"
+        ],
+        "operation": "cut",
+        "name": "Face seal tool"
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Hull",
+        "tools": [
+          "SealOuter"
+        ],
+        "operation": "cut",
+        "name": "Face seal 2.05 x 1.16"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "edges": [
+          [
+            53,
+            4.825,
+            38.84
+          ],
+          [
+            53,
+            4.825,
+            40
+          ],
+          [
+            53,
+            6.875,
+            38.84
+          ],
+          [
+            53,
+            6.875,
+            40
+          ]
+        ],
+        "radius": 0.2,
+        "body": "Hull",
+        "name": "Seat R0.2"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          12.5,
+          81.5,
+          3
+        ],
+        "diameter": 6,
+        "height": 5,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Board pad 1",
+        "operation": "join",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          7,
+          78.5,
+          3
+        ],
+        "length": 5.5,
+        "width": 6,
+        "height": 5,
+        "targets": [
+          "Hull"
+        ],
+        "operation": "join",
+        "name": "Wall link 1"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          12.5,
+          139.5,
+          3
+        ],
+        "diameter": 6,
+        "height": 5,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Board pad 2",
+        "operation": "join",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          7,
+          136.5,
+          3
+        ],
+        "length": 5.5,
+        "width": 6,
+        "height": 5,
+        "targets": [
+          "Hull"
+        ],
+        "operation": "join",
+        "name": "Wall link 2"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          61.5,
+          81.5,
+          3
+        ],
+        "diameter": 6,
+        "height": 5,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Board pad 3",
+        "operation": "join",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          61.5,
+          139.5,
+          3
+        ],
+        "diameter": 6,
+        "height": 5,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Board pad 4",
+        "operation": "join",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          82,
+          80,
+          3
+        ],
+        "diameter": 6,
+        "height": 5,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Board pad 5",
+        "operation": "join",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          82,
+          127,
+          3
+        ],
+        "diameter": 6,
+        "height": 5,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Board pad 6",
+        "operation": "join",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "edges": [
+          [
+            7.5,
+            78.5,
+            7
+          ],
+          [
+            7.5,
+            84.5,
+            7
+          ],
+          [
+            7.5,
+            142.5,
+            7
+          ]
+        ],
+        "radius": 4.25,
+        "body": "Hull",
+        "name": "Link root blends"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "Link 2 transition blank",
+        "body_name": "LinkBlend",
+        "corner": [
+          7,
+          131.81375661375662,
+          3
+        ],
+        "length": 5.200085105997712,
+        "width": 4.936243386243376,
+        "height": 5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          12.200085105997712,
+          132.25,
+          2
+        ],
+        "diameter": 8.5,
+        "height": 7,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Tangent to post 12",
+        "operation": "cut",
+        "targets": [
+          "LinkBlend"
+        ]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Hull",
+        "tools": [
+          "LinkBlend"
+        ],
+        "operation": "join",
+        "name": "Linked pad 2 tangent return"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          7,
+          80.25,
+          3
+        ],
+        "length": 92,
+        "width": 2.5,
+        "height": 3,
+        "targets": [
+          "Hull"
+        ],
+        "operation": "join",
+        "name": "Cross rib 2.50"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "edges": [
+          [
+            98.5,
+            80.25,
+            5
+          ],
+          [
+            98.5,
+            82.75,
+            5
+          ]
+        ],
+        "radius": 4.25,
+        "body": "Hull",
+        "name": "Right rib returns"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "Rib return 1 blank",
+        "body_name": "RibBlend1",
+        "corner": [
+          12.5,
+          79.22413793103448,
+          3
+        ],
+        "length": 4.723610906922797,
+        "width": 1.2758620689655231,
+        "height": 3,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          17.223610906922797,
+          76.0,
+          2
+        ],
+        "diameter": 8.5,
+        "height": 6,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Rib return 1 tangent",
+        "operation": "cut",
+        "targets": [
+          "RibBlend1"
+        ]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Hull",
+        "tools": [
+          "RibBlend1"
+        ],
+        "operation": "join",
+        "name": "Rib return 1 joint"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "Rib return 2 blank",
+        "body_name": "RibBlend2",
+        "corner": [
+          56.776389093077206,
+          79.22413793103448,
+          3
+        ],
+        "length": 4.723610906922794,
+        "width": 1.2758620689655231,
+        "height": 3,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          56.776389093077206,
+          76.0,
+          2
+        ],
+        "diameter": 8.5,
+        "height": 6,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Rib return 2 tangent",
+        "operation": "cut",
+        "targets": [
+          "RibBlend2"
+        ]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Hull",
+        "tools": [
+          "RibBlend2"
+        ],
+        "operation": "join",
+        "name": "Rib return 2 joint"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "Rib return 3 blank",
+        "body_name": "RibBlend3",
+        "corner": [
+          61.5,
+          79.22413793103448,
+          3
+        ],
+        "length": 4.723610906922801,
+        "width": 1.2758620689655231,
+        "height": 3,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          66.2236109069228,
+          76.0,
+          2
+        ],
+        "diameter": 8.5,
+        "height": 6,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Rib return 3 tangent",
+        "operation": "cut",
+        "targets": [
+          "RibBlend3"
+        ]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Hull",
+        "tools": [
+          "RibBlend3"
+        ],
+        "operation": "join",
+        "name": "Rib return 3 joint"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "Rib return 4 blank",
+        "body_name": "RibBlend4",
+        "corner": [
+          75.95330668877608,
+          78.34482758620689,
+          3
+        ],
+        "length": 6.046693311223919,
+        "width": 2.1551724137931103,
+        "height": 3,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          75.95330668877608,
+          76.0,
+          2
+        ],
+        "diameter": 8.5,
+        "height": 6,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Rib return 4 tangent",
+        "operation": "cut",
+        "targets": [
+          "RibBlend4"
+        ]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Hull",
+        "tools": [
+          "RibBlend4"
+        ],
+        "operation": "join",
+        "name": "Rib return 4 joint"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "Rib return 5 blank",
+        "body_name": "RibBlend5",
+        "corner": [
+          82,
+          78.34482758620689,
+          3
+        ],
+        "length": 6.046693311223919,
+        "width": 2.1551724137931103,
+        "height": 3,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          88.04669331122392,
+          76.0,
+          2
+        ],
+        "diameter": 8.5,
+        "height": 6,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Rib return 5 tangent",
+        "operation": "cut",
+        "targets": [
+          "RibBlend5"
+        ]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Hull",
+        "tools": [
+          "RibBlend5"
+        ],
+        "operation": "join",
+        "name": "Rib return 5 joint"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "Rib return 6 blank",
+        "body_name": "RibBlend6",
+        "corner": [
+          12.5,
+          82.5,
+          3
+        ],
+        "length": 4.723610906922797,
+        "width": 1.2758620689655231,
+        "height": 3,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          17.223610906922797,
+          87.0,
+          2
+        ],
+        "diameter": 8.5,
+        "height": 6,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Rib return 6 tangent",
+        "operation": "cut",
+        "targets": [
+          "RibBlend6"
+        ]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Hull",
+        "tools": [
+          "RibBlend6"
+        ],
+        "operation": "join",
+        "name": "Rib return 6 joint"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "Rib return 7 blank",
+        "body_name": "RibBlend7",
+        "corner": [
+          56.776389093077206,
+          82.5,
+          3
+        ],
+        "length": 4.723610906922794,
+        "width": 1.2758620689655231,
+        "height": 3,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          56.776389093077206,
+          87.0,
+          2
+        ],
+        "diameter": 8.5,
+        "height": 6,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Rib return 7 tangent",
+        "operation": "cut",
+        "targets": [
+          "RibBlend7"
+        ]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Hull",
+        "tools": [
+          "RibBlend7"
+        ],
+        "operation": "join",
+        "name": "Rib return 7 joint"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "Rib return 8 blank",
+        "body_name": "RibBlend8",
+        "corner": [
+          61.5,
+          82.5,
+          3
+        ],
+        "length": 4.723610906922801,
+        "width": 1.2758620689655231,
+        "height": 3,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          66.2236109069228,
+          87.0,
+          2
+        ],
+        "diameter": 8.5,
+        "height": 6,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Rib return 8 tangent",
+        "operation": "cut",
+        "targets": [
+          "RibBlend8"
+        ]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Hull",
+        "tools": [
+          "RibBlend8"
+        ],
+        "operation": "join",
+        "name": "Rib return 8 joint"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "Rib return 9 blank",
+        "body_name": "RibBlend9",
+        "corner": [
+          80.11254139118232,
+          82.5,
+          3
+        ],
+        "length": 1.8874586088176812,
+        "width": 0.39655172413793593,
+        "height": 3,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          80.11254139118232,
+          87.0,
+          2
+        ],
+        "diameter": 8.5,
+        "height": 6,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Rib return 9 tangent",
+        "operation": "cut",
+        "targets": [
+          "RibBlend9"
+        ]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Hull",
+        "tools": [
+          "RibBlend9"
+        ],
+        "operation": "join",
+        "name": "Rib return 9 joint"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "Rib return 10 blank",
+        "body_name": "RibBlend10",
+        "corner": [
+          82,
+          82.5,
+          3
+        ],
+        "length": 1.8874586088176812,
+        "width": 0.39655172413793593,
+        "height": 3,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          83.88745860881768,
+          87.0,
+          2
+        ],
+        "diameter": 8.5,
+        "height": 6,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "name": "Rib return 10 tangent",
+        "operation": "cut",
+        "targets": [
+          "RibBlend10"
+        ]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Hull",
+        "tools": [
+          "RibBlend10"
+        ],
+        "operation": "join",
+        "name": "Rib return 10 joint"
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          2.8,
+          68.24,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 01 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          103.2,
+          99.76,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 02 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          103.2,
+          68.24,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 03 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          2.8,
+          99.76,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 04 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          38.0,
+          2.8,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 05 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          62.0,
+          165.2,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 06 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          68.0,
+          2.8,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 07 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          33.0,
+          165.2,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 08 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          2.8,
+          36.72,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 09 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          103.2,
+          131.28,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 10 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          103.2,
+          36.72,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 11 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          2.8,
+          131.28,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 12 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          4.3,
+          5.2,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 13 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          101.7,
+          162.8,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 14 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          101.7,
+          5.2,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 15 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          4.3,
+          162.8,
+          40
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 7.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 6.0,
+        "name": "Lid clamp 16 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          12.5,
+          81.5,
+          8
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 5.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 4.0,
+        "name": "Board mount 1 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          12.5,
+          139.5,
+          8
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 5.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 4.0,
+        "name": "Board mount 2 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          61.5,
+          81.5,
+          8
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 5.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 4.0,
+        "name": "Board mount 3 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          61.5,
+          139.5,
+          8
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 5.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 4.0,
+        "name": "Board mount 4 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          82,
+          80,
+          8
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 5.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 4.0,
+        "name": "Board mount 5 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          82,
+          127,
+          8
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.05,
+        "depth": 5.6,
+        "thread": "M2.5x0.45",
+        "thread_class": "6H",
+        "thread_depth": 4.0,
+        "name": "Board mount 6 M2.5 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          3,
+          17.5,
+          0
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.5,
+        "depth": 7.0,
+        "thread": "M3x0.5",
+        "thread_class": "6H",
+        "thread_depth": 5.0,
+        "name": "Base mount 1 M3 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          103,
+          17.5,
+          0
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.5,
+        "depth": 7.0,
+        "thread": "M3x0.5",
+        "thread_class": "6H",
+        "thread_depth": 5.0,
+        "name": "Base mount 2 M3 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          3,
+          150.5,
+          0
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.5,
+        "depth": 7.0,
+        "thread": "M3x0.5",
+        "thread_class": "6H",
+        "thread_depth": 5.0,
+        "name": "Base mount 3 M3 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          103,
+          150.5,
+          0
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 2.5,
+        "depth": 7.0,
+        "thread": "M3x0.5",
+        "thread_class": "6H",
+        "thread_depth": 5.0,
+        "name": "Base mount 4 M3 tapped",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          23,
+          0,
+          20
+        ],
+        "diameter": 24,
+        "height": 4.5,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "name": "CAM 1 shoulder seat - seal land",
+        "operation": "cut",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          23,
+          4.5,
+          20
+        ],
+        "diameter": 8.2,
+        "height": 4,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "name": "CAM 1 clearance bore - no panel thread",
+        "operation": "cut",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          53,
+          0,
+          20
+        ],
+        "diameter": 24,
+        "height": 4.5,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "name": "CAM 2 shoulder seat - seal land",
+        "operation": "cut",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          53,
+          4.5,
+          20
+        ],
+        "diameter": 8.2,
+        "height": 4,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "name": "CAM 2 clearance bore - no panel thread",
+        "operation": "cut",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          83,
+          0,
+          20
+        ],
+        "diameter": 24,
+        "height": 4.5,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "name": "CAM 3 shoulder seat - seal land",
+        "operation": "cut",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          83,
+          4.5,
+          20
+        ],
+        "diameter": 8.2,
+        "height": 4,
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "name": "CAM 3 clearance bore - no panel thread",
+        "operation": "cut",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          79.0,
+          168,
+          20
+        ],
+        "diameter": 13.0,
+        "height": 8.5,
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "name": "Rear hybrid clearance bore - no panel thread",
+        "operation": "cut",
+        "targets": [
+          "Hull"
+        ]
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "body": "Hull",
+        "distance": 0.3,
+        "edges": [
+          [
+            27.1,
+            4.5,
+            20
+          ],
+          [
+            57.1,
+            4.5,
+            20
+          ],
+          [
+            87.1,
+            4.5,
+            20
+          ]
+        ],
+        "name": "Wet front x3 0.30 equal legs - 45 deg proposed"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "body": "Hull",
+        "distance": 0.3,
+        "edges": [
+          [
+            85.5,
+            168.0,
+            20
+          ]
+        ],
+        "name": "Wet rear 0.30 equal legs - 45 deg proposed"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "Graphite grey 6061",
+        "density_g_cm3": 2.7,
+        "color": "#424A53",
+        "pbr": {
+          "metallic": 0.75,
+          "roughness": 0.39,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "Hull"
+        ],
+        "material": "Graphite grey 6061"
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "file": "VL03W-F2-Assembly-MAX.step",
+  "sha256": "c078cec38e101b5c30bd095fe98886efed2efa66b2a7029bab6987ad9336c4a1",
+  "total_solids": 200,
+  "invalid": [],
+  "total_pairs": 19900,
+  "candidates": 367,
+  "kernel_errors": [],
+  "positive_common": [
+    [
+      "Hull",
+      "CAM1-SealFree",
+      12.47905059
+    ],
+    [
+      "Hull",
+      "CAM2-SealFree",
+      12.47905059
+    ],
+    [
+      "Hull",
+      "CAM3-SealFree",
+      12.47905059
+    ],
+    [
+      "Hull",
+      "Rear-SealFree",
+      22.48350993
+    ],
+    [
+      "CAM1-Seat",
+      "CAM1-Nut",
+      455.11468503
+    ],
+    [
+      "CAM2-Seat",
+      "CAM2-Nut",
+      455.11468503
+    ],
+    [
+      "CAM3-Seat",
+      "CAM3-Nut",
+      455.11468503
+    ],
+    [
+      "Rear-Seat",
+      "Rear-SealFree",
+      2.95188604
+    ]
+  ],
+  "false_positive_probes": [
+    [
+      "CAM1-Seat",
+      "CAM1-Nut",
+      [
+        28,
+        11.1,
+        20.0
+      ],
+      [
+        "OUT",
+        "IN",
+        "IN"
+      ]
+    ],
+    [
+      "CAM2-Seat",
+      "CAM2-Nut",
+      [
+        58,
+        11.1,
+        20.0
+      ],
+      [
+        "OUT",
+        "IN",
+        "IN"
+      ]
+    ],
+    [
+      "CAM3-Seat",
+      "CAM3-Nut",
+      [
+        88,
+        11.1,
+        20.0
+      ],
+      [
+        "OUT",
+        "IN",
+        "IN"
+      ]
+    ]
+  ]
+}

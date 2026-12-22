@@ -1,0 +1,68 @@
+{
+  "VL01": {
+    "solids": 811,
+    "weight_g": 341.69,
+    "matched": 4,
+    "mm3": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mm": [
+      0.0,
+      11.2,
+      0.0
+    ]
+  },
+  "VL02": {
+    "solids": 168,
+    "weight_g": 476.32,
+    "matched": 4,
+    "mm3": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mm": [
+      0.0,
+      15.0,
+      0.0
+    ]
+  },
+  "VL03W": {
+    "solids": 186,
+    "weight_g": 882.67,
+    "matched": 16,
+    "mm3": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mm": [
+      0.0,
+      12.6,
+      0.0
+    ]
+  },
+  "VL01T": {
+    "solids": 811,
+    "weight_g": 328.34,
+    "matched": 4,
+    "mm3": [
+      0.0
+    ],
+    "mm": [
+      0.0
+    ]
+  },
+  "common_block_delta": 0.0,
+  "MAX": {
+    "file": "VL03W-F2-Assembly-MAX.step",
+    "count": 200,
+    "differences": {
+      "Hull": 0.0,
+      "Block": 0.0,
+      "Lid": 0.0
+    }
+  }
+}

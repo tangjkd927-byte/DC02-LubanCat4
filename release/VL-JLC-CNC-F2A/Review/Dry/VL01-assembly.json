@@ -1,0 +1,13 @@
+{
+  "assembly": "VL01-F2-Assembly.step",
+  "sha256": "9be617d52cf744978f14a54f909d2fff8498e0c4e5b79a4330f8b866957f1794",
+  "bodies": 811,
+  "invalid": [],
+  "total_pairs": 328455,
+  "bbox_overlap": 2630,
+  "excluded_neighboring_wire": 998,
+  "boolean_tests": 1632,
+  "failures": [],
+  "intersections": [],
+  "tolerance_mm3": 1e-06
+}

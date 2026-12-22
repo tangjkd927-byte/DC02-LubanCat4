@@ -1,0 +1,136 @@
+{
+  "commands": [
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          52,
+          146,
+          0
+        ],
+        "length": 54,
+        "width": 22,
+        "height": 40,
+        "operation": "new",
+        "name": "R blank",
+        "body_name": "R"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "body": "R",
+        "radius": 6.5,
+        "edges": [
+          [
+            106,
+            168,
+            20
+          ]
+        ],
+        "name": "R rear outside R6.50"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          50,
+          144,
+          4
+        ],
+        "length": 48.5,
+        "width": 16.5,
+        "height": 38,
+        "operation": "new",
+        "name": "Void blank",
+        "body_name": "Void"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "body": "Void",
+        "radius": 4.25,
+        "edges": [
+          [
+            98.5,
+            160.5,
+            20
+          ]
+        ],
+        "name": "Tangent R4.25"
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "R",
+        "tools": [
+          "Void"
+        ],
+        "operation": "cut",
+        "name": "Dry side cavity"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          79,
+          168,
+          20
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "diameter": 13,
+        "height": 8.5,
+        "operation": "cut",
+        "targets": [
+          "R"
+        ],
+        "name": "Hybrid plain through"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "body": "R",
+        "distance": 0.3,
+        "edges": [
+          [
+            85.5,
+            168.0,
+            20
+          ]
+        ],
+        "name": "Wet rear 0.30 equal legs - 45 deg proposed"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "Graphite grey 6061",
+        "density_g_cm3": 2.7,
+        "color": "#424A53",
+        "pbr": {
+          "metallic": 0.75,
+          "roughness": 0.39,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "R"
+        ],
+        "material": "Graphite grey 6061"
+      }
+    }
+  ]
+}

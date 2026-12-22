@@ -1,0 +1,124 @@
+{
+  "commands": [
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          30.5,
+          100,
+          32
+        ],
+        "length": 16,
+        "width": 36,
+        "height": 3,
+        "operation": "new",
+        "name": "Clamp flange 16 x 36 x 3",
+        "body_name": "Block"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          30.5,
+          110,
+          16.6
+        ],
+        "length": 16,
+        "width": 16,
+        "height": 15.4,
+        "operation": "join",
+        "name": "Chip-side pillar 16 x 16",
+        "targets": [
+          "Block"
+        ]
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "body": "Block",
+        "edges": [
+          [
+            38.5,
+            110,
+            32
+          ],
+          [
+            38.5,
+            126,
+            32
+          ]
+        ],
+        "radius": 1.5,
+        "name": "Two open shoulder roots R1.5"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          38.5,
+          104,
+          31.9
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter": 2.4,
+        "height": 3.2,
+        "operation": "cut",
+        "targets": [
+          "Block"
+        ],
+        "name": "Clear hole 1 - unthreaded"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          38.5,
+          132,
+          31.9
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter": 2.4,
+        "height": 3.2,
+        "operation": "cut",
+        "targets": [
+          "Block"
+        ],
+        "name": "Clear hole 2 - unthreaded"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "Machined 6061",
+        "density_g_cm3": 2.7,
+        "color": "#C9CED2",
+        "pbr": {
+          "metallic": 0.74,
+          "roughness": 0.35,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "Block"
+        ],
+        "material": "Machined 6061"
+      }
+    }
+  ]
+}

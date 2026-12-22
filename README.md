@@ -1,4 +1,53 @@
-# VL-02 · USB CAMERA GATEWAY
+# USB CAMERA GATEWAY · VL 系列
+
+**当前机械交付版本 [VL-Series-F2A](https://github.com/tangjkd927-byte/DC02-LubanCat4/tree/VL-Series-F2A)**　2026-12-22
+
+[三款 CNC 加工包](release/VL-JLC-CNC-F2A.zip) · [总装、零件模型和复核资料](release/VL-F2A-Models.zip) · [加工与复核说明 PDF](release/VL-JLC-CNC-F2A/00-F2A加工与复核.pdf) · [首件检查表](release/VL-JLC-CNC-F2A/Review/05-首件检查表.csv)
+
+本版覆盖单路 VL-01、双路 VL-02 和三路水密版 VL-03W。F2A 沿用 F2 的结构、孔位和零件图号，只修订 VL-03W 底壳与前后试片的安装面粗糙度。加工前请核对图签版本。当前用于首件审图和询价，尚未下单或完成水密验证。
+
+## 按型号查找
+
+| 型号 | 整机 STEP | 三维零件 | 加工文件及面板印版 | 上传说明 |
+| --- | --- | --- | --- | --- |
+| VL-01 · 单路 | [总装](release/VL-JLC-CNC-F2A/Assembly/VL01-F2-Assembly.step) | [三件 STP](release/VL-JLC-CNC-F2A/Parts/VL01) | [零件图](release/VL-JLC-CNC-F2A/CNC/VL01) · [UV09](release/VL-JLC-CNC-F2A/CNC/VL01/01-Hull/UV) | [VL-01](release/VL-JLC-CNC-F2A/CNC/VL01/00-上传说明.txt) |
+| VL-02 · 双路 | [总装](release/VL-JLC-CNC-F2A/Assembly/VL02-F2-Assembly.step) | [三件 STP](release/VL-JLC-CNC-F2A/Parts/VL02) | [零件图](release/VL-JLC-CNC-F2A/CNC/VL02) · [UV09](release/VL-JLC-CNC-F2A/CNC/VL02/01-Hull/UV) | [VL-02](release/VL-JLC-CNC-F2A/CNC/VL02/00-上传说明.txt) |
+| VL-03W · 三路水密 | [标准总装](release/VL-JLC-CNC-F2A/Assembly/VL03W-F2-Assembly.step) · [满配占位](release/VL-JLC-CNC-F2A/Assembly/VL03W-F2-Assembly-MAX.step) | [三件 STP](release/VL-JLC-CNC-F2A/Parts/VL03W) | [零件图](release/VL-JLC-CNC-F2A/CNC/VL03W) · [UV09-F2](release/VL-JLC-CNC-F2A/CNC/VL03W/01-Hull/UV) | [VL-03W](release/VL-JLC-CNC-F2A/CNC/VL03W/00-上传说明.txt) |
+
+[原生 SolidCraft 模型及建模参数](release/VL-JLC-CNC-F2A/Source) · [模型坐标与线束说明](release/VL-JLC-CNC-F2A/Source/00-模型说明.md) · [装配干涉与工艺核验](release/VL-JLC-CNC-F2A/Review/00-核验范围.md)
+
+## 一件一图
+
+每台含底壳、分体散热上盖和导热块各 1 件。CNC 目录按件提供同名 STP、PDF 和 DWG。每个零件分别选 STP 和工程图，底壳另选对应的白墨 UV 图纸。总装 STEP 只供配合检查。
+
+| 型号 | 底壳 | 散热上盖 | 导热块 |
+| --- | --- | --- | --- |
+| VL-01 | [STP](release/VL-JLC-CNC-F2A/CNC/VL01/01-Hull/VL01-F2-Hull.stp) · [PDF](release/VL-JLC-CNC-F2A/CNC/VL01/01-Hull/VL01-F2-Hull.pdf) · [DWG](release/VL-JLC-CNC-F2A/CNC/VL01/01-Hull/VL01-F2-Hull.dwg) | [STP](release/VL-JLC-CNC-F2A/CNC/VL01/02-Lid/VL01-F2-Lid.stp) · [PDF](release/VL-JLC-CNC-F2A/CNC/VL01/02-Lid/VL01-F2-Lid.pdf) · [DWG](release/VL-JLC-CNC-F2A/CNC/VL01/02-Lid/VL01-F2-Lid.dwg) | [STP](release/VL-JLC-CNC-F2A/CNC/VL01/03-Block/VL01-F2-Block.stp) · [PDF](release/VL-JLC-CNC-F2A/CNC/VL01/03-Block/VL01-F2-Block.pdf) · [DWG](release/VL-JLC-CNC-F2A/CNC/VL01/03-Block/VL01-F2-Block.dwg) |
+| VL-02 | [STP](release/VL-JLC-CNC-F2A/CNC/VL02/01-Hull/VL02-F2-Hull.stp) · [PDF](release/VL-JLC-CNC-F2A/CNC/VL02/01-Hull/VL02-F2-Hull.pdf) · [DWG](release/VL-JLC-CNC-F2A/CNC/VL02/01-Hull/VL02-F2-Hull.dwg) | [STP](release/VL-JLC-CNC-F2A/CNC/VL02/02-Lid/VL02-F2-Lid.stp) · [PDF](release/VL-JLC-CNC-F2A/CNC/VL02/02-Lid/VL02-F2-Lid.pdf) · [DWG](release/VL-JLC-CNC-F2A/CNC/VL02/02-Lid/VL02-F2-Lid.dwg) | [STP](release/VL-JLC-CNC-F2A/CNC/VL02/03-Block/VL02-F2-Block.stp) · [PDF](release/VL-JLC-CNC-F2A/CNC/VL02/03-Block/VL02-F2-Block.pdf) · [DWG](release/VL-JLC-CNC-F2A/CNC/VL02/03-Block/VL02-F2-Block.dwg) |
+| VL-03W | [STP](release/VL-JLC-CNC-F2A/CNC/VL03W/01-Hull/VL03W-F2-Hull.stp) · [PDF](release/VL-JLC-CNC-F2A/CNC/VL03W/01-Hull/VL03W-F2-Hull.pdf) · [DWG](release/VL-JLC-CNC-F2A/CNC/VL03W/01-Hull/VL03W-F2-Hull.dwg) | [STP](release/VL-JLC-CNC-F2A/CNC/VL03W/02-Lid/VL03W-F2-Lid.stp) · [PDF](release/VL-JLC-CNC-F2A/CNC/VL03W/02-Lid/VL03W-F2-Lid.pdf) · [DWG](release/VL-JLC-CNC-F2A/CNC/VL03W/02-Lid/VL03W-F2-Lid.dwg) | [STP](release/VL-JLC-CNC-F2A/CNC/VL03W/03-Block/VL03W-F2-Block.stp) · [PDF](release/VL-JLC-CNC-F2A/CNC/VL03W/03-Block/VL03W-F2-Block.pdf) · [DWG](release/VL-JLC-CNC-F2A/CNC/VL03W/03-Block/VL03W-F2-Block.dwg) |
+
+- **VL-01、VL-02** 使用 F2 图签。右前角内壁已局部补强。上盖装块螺纹为内侧盲孔，装配前核对成品余壁和热垫压缩量。
+- **VL-03W** 底壳用 F2A 图签，上盖和导热块用 F2 图签。仅前端 3 个 Ø24 平底窝底面及后端与 Ø13 孔同心的 Ø38.2 外安装平面标 Ra1.6 μm。其余加工面均为 Ra3.2 μm。后端保留平面，禁止铣窝。详见[安装面图示](release/VL-JLC-CNC-F2A/VL03W-F2A-安装面核对.pdf)。接头夹持和倒角仍需确认，整机需另做密封与压力试验。
+
+## 加工包与试配件
+
+| 下载 | 范围 |
+| --- | --- |
+| [三款 F2A 合并加工包](release/VL-JLC-CNC-F2A.zip) | 9 个正式零件、配套图纸、三套 UV 和验收资料 |
+| [VL-03W 单独加工包](release/VL03W-JLC-CNC-F2A.zip) | 与合并包中的三件一致，另附本型号的局部加工说明和检查表 |
+| [VL-03W 前后试片](release/VL03W-F2A-Test.zip) | 可选。前、后试片执行 F2A 对应区域的粗糙度，供接头试装 |
+| [VL-01 裸铝试装件](release/VL01T-F2-ColdFit.zip) | 可选。沿用 F2 底壳和上盖，未含导热块、表处和印刷，避免重复下料 |
+
+[四个 F2A 压缩包校验值](release/VL-F2A-SHA256.txt) · [本次全部交付文件校验值](release/VL-F2A-files.sha256) · [历史与本次交付件校验值](SHA256SUMS.txt)
+
+## 历史版本
+
+以下文件保留用于追溯。旧结构、印版、BOM 和电路板资料按各自版本使用。当前加工请从上方 F2A 入口选取。
+
+<details>
+<summary>VL-02 · C5N / UV08 机械和外观资料</summary>
+
+## VL-02 · USB CAMERA GATEWAY
 
 双路 USB 摄像头转以太网，**C5N 结构 / UV08 白墨标识**。右侧按顺序保留 CRT 公司图标和白框、USB CAMERA GATEWAY、VL-02。前面板有两个 USB 插座和五个指示灯窗，后面板为电源与网络混合座和按键。
 
@@ -33,6 +82,8 @@
 [UV08 校验值](release/VL02-C5N-UV08/SHA256SUMS.txt) · [机械加工文件校验值](manufacturing/VL02-C5N-UV08/SHA256SUMS.txt) · [仓库交付件校验值](SHA256SUMS.txt) · [核验记录](release/VL02-C5N-UV08/04-Review)
 
 本次仅更新工程图、整机效果图和 CNC 加工资料。下方归档中的四灯板、导光柱、原 BOM 及旧版图纸仅供追溯，请勿与本版五灯窗底壳混用。
+
+</details>
 
 <details>
 <summary>历史交付记录 · UV04 及更早版本</summary>

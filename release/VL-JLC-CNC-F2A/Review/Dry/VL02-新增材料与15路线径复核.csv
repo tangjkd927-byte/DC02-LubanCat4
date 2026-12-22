@@ -1,0 +1,16 @@
+﻿路径,段数,外接半径 mm,到新增材料包围盒的保守间隙下界 mm,坐标来源
+CAM1_1,179,0.775,75.642,VL02-F2-paths.csv
+CAM1_2,179,0.775,73.992,VL02-F2-paths.csv
+CAM1_3,179,0.775,72.344,VL02-F2-paths.csv
+CAM1_4,179,0.775,70.698,VL02-F2-paths.csv
+CAM2_1,250,0.775,39.753,VL02-F2-paths.csv
+CAM2_2,250,0.775,38.241,VL02-F2-paths.csv
+CAM2_3,250,0.775,36.745,VL02-F2-paths.csv
+CAM2_4,250,0.775,35.267,VL02-F2-paths.csv
+LAN,445,3.21,43.647,VL02-F2-paths.csv
+DC24 positive,102,1.025,117.629,VL02-F2-paths.csv
+DC24 return,101,1.025,116.616,VL02-F2-paths.csv
+V5 return,246,1.2,114.745,VL02-F2-paths.csv
+V5 positive,267,1.2,114.511,VL02-F2-paths.csv
+KEY PB,432,0.525,71.568,VL02-F2-paths.csv
+KEY GND,448,0.525,70.534,VL02-F2-paths.csv

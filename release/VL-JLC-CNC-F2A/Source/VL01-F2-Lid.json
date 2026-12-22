@@ -1,0 +1,997 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Fin_height",
+        "expression": "6 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Fin_width",
+        "expression": "1.1 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Guard_fin",
+        "expression": "2.4 mm"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          0,
+          0,
+          0
+        ],
+        "length": 94,
+        "width": 132,
+        "height": 3,
+        "operation": "new",
+        "name": "Lid",
+        "body_name": "Lid"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "body": "Lid",
+        "name": "Lid outer R7",
+        "edges": [
+          [
+            0,
+            0,
+            1.5
+          ],
+          [
+            94,
+            0,
+            1.5
+          ],
+          [
+            0,
+            132,
+            1.5
+          ],
+          [
+            94,
+            132,
+            1.5
+          ]
+        ],
+        "radius": 7
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "body": "Lid",
+        "name": "Lid rim",
+        "edges": [
+          [
+            0,
+            66,
+            3
+          ]
+        ],
+        "distance": 0.2
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          4.3,
+          5.2,
+          0
+        ],
+        "diameter": 3.0,
+        "height": 3,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "operation": "cut",
+        "name": "B4 M2.5 clearance 1"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          89.7,
+          5.2,
+          0
+        ],
+        "diameter": 3.0,
+        "height": 3,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "operation": "cut",
+        "name": "B4 M2.5 clearance 2"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          4.3,
+          126.8,
+          0
+        ],
+        "diameter": 3.0,
+        "height": 3,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "operation": "cut",
+        "name": "B4 M2.5 clearance 3"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          89.7,
+          126.8,
+          0
+        ],
+        "diameter": 3.0,
+        "height": 3,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "operation": "cut",
+        "name": "B4 M2.5 clearance 4"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "F01 4x 90 deg seats",
+        "body": "Lid",
+        "edges": [
+          [
+            5.8,
+            5.2,
+            3
+          ],
+          [
+            91.2,
+            5.2,
+            3
+          ],
+          [
+            5.8,
+            126.8,
+            3
+          ],
+          [
+            91.2,
+            126.8,
+            3
+          ]
+        ],
+        "distance": 1.25
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Fin_length",
+        "expression": "112 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "End_cut",
+        "expression": "4.5 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Rail_h",
+        "expression": "4.2 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Rail_length",
+        "expression": "102 mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Rail_end",
+        "expression": "2.4 mm"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "7.1 mm - Guard_fin/2",
+          "(132 mm - Rail_length) / 2",
+          3
+        ],
+        "length": "Guard_fin",
+        "width": "Rail_length",
+        "height": "Rail_h",
+        "operation": "join",
+        "name": "Guard fin 1",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "13 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 2",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "18 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 3",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "23 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 4",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "28 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 5",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "32.8 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 6",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "38.8 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 7",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "44.2 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 8",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "49.8 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 9",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "55.2 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 10",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "61.2 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 11",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "66 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 12",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "71 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 13",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "76 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 14",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "81 mm - Fin_width/2",
+          "(132 mm - Fin_length) / 2",
+          3
+        ],
+        "length": "Fin_width",
+        "width": "Fin_length",
+        "height": "Fin_height",
+        "operation": "join",
+        "name": "Cooling fin 15",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "86.9 mm - Guard_fin/2",
+          "(132 mm - Rail_length) / 2",
+          3
+        ],
+        "length": "Guard_fin",
+        "width": "Rail_length",
+        "height": "Rail_h",
+        "operation": "join",
+        "name": "Guard fin 17",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "body": "Lid",
+        "name": "Paired end ramps",
+        "edges": [
+          [
+            13,
+            10,
+            9
+          ],
+          [
+            13,
+            122,
+            9
+          ],
+          [
+            18,
+            10,
+            9
+          ],
+          [
+            18,
+            122,
+            9
+          ],
+          [
+            23,
+            10,
+            9
+          ],
+          [
+            23,
+            122,
+            9
+          ],
+          [
+            28,
+            10,
+            9
+          ],
+          [
+            28,
+            122,
+            9
+          ],
+          [
+            32.8,
+            10,
+            9
+          ],
+          [
+            32.8,
+            122,
+            9
+          ],
+          [
+            38.8,
+            10,
+            9
+          ],
+          [
+            38.8,
+            122,
+            9
+          ],
+          [
+            44.2,
+            10,
+            9
+          ],
+          [
+            44.2,
+            122,
+            9
+          ],
+          [
+            49.8,
+            10,
+            9
+          ],
+          [
+            49.8,
+            122,
+            9
+          ],
+          [
+            55.2,
+            10,
+            9
+          ],
+          [
+            55.2,
+            122,
+            9
+          ],
+          [
+            61.2,
+            10,
+            9
+          ],
+          [
+            61.2,
+            122,
+            9
+          ],
+          [
+            66,
+            10,
+            9
+          ],
+          [
+            66,
+            122,
+            9
+          ],
+          [
+            71,
+            10,
+            9
+          ],
+          [
+            71,
+            122,
+            9
+          ],
+          [
+            76,
+            10,
+            9
+          ],
+          [
+            76,
+            122,
+            9
+          ],
+          [
+            81,
+            10,
+            9
+          ],
+          [
+            81,
+            122,
+            9
+          ]
+        ],
+        "distance": "End_cut"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "body": "Lid",
+        "name": "Satin fin crowns",
+        "edges": [
+          [
+            12.45,
+            66,
+            9
+          ],
+          [
+            13.55,
+            66,
+            9
+          ],
+          [
+            17.45,
+            66,
+            9
+          ],
+          [
+            18.55,
+            66,
+            9
+          ],
+          [
+            22.45,
+            66,
+            9
+          ],
+          [
+            23.55,
+            66,
+            9
+          ],
+          [
+            27.45,
+            66,
+            9
+          ],
+          [
+            28.55,
+            66,
+            9
+          ],
+          [
+            32.25,
+            66,
+            9
+          ],
+          [
+            33.35,
+            66,
+            9
+          ],
+          [
+            38.25,
+            66,
+            9
+          ],
+          [
+            39.35,
+            66,
+            9
+          ],
+          [
+            43.650000000000006,
+            66,
+            9
+          ],
+          [
+            44.75,
+            66,
+            9
+          ],
+          [
+            49.25,
+            66,
+            9
+          ],
+          [
+            50.349999999999994,
+            66,
+            9
+          ],
+          [
+            54.65,
+            66,
+            9
+          ],
+          [
+            55.75,
+            66,
+            9
+          ],
+          [
+            60.65,
+            66,
+            9
+          ],
+          [
+            61.75,
+            66,
+            9
+          ],
+          [
+            65.45,
+            66,
+            9
+          ],
+          [
+            66.55,
+            66,
+            9
+          ],
+          [
+            70.45,
+            66,
+            9
+          ],
+          [
+            71.55,
+            66,
+            9
+          ],
+          [
+            75.45,
+            66,
+            9
+          ],
+          [
+            76.55,
+            66,
+            9
+          ],
+          [
+            80.45,
+            66,
+            9
+          ],
+          [
+            81.55,
+            66,
+            9
+          ]
+        ],
+        "distance": 0.2
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "body": "Lid",
+        "name": "Lower shoulder ramps",
+        "edges": [
+          [
+            7.1,
+            15,
+            7.2
+          ],
+          [
+            7.1,
+            117,
+            7.2
+          ],
+          [
+            86.9,
+            15,
+            7.2
+          ],
+          [
+            86.9,
+            117,
+            7.2
+          ]
+        ],
+        "distance": "Rail_end"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "body": "Lid",
+        "name": "Outer rail edge breaks",
+        "edges": [
+          [
+            5.9,
+            66,
+            7.2
+          ],
+          [
+            8.3,
+            66,
+            7.2
+          ],
+          [
+            85.7,
+            66,
+            7.2
+          ],
+          [
+            88.1,
+            66,
+            7.2
+          ]
+        ],
+        "distance": 0.5
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "BH1 enclosed mounting pad",
+        "corner": [
+          48.2,
+          24,
+          -5
+        ],
+        "length": 20,
+        "width": 40,
+        "height": 5,
+        "operation": "join",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "body": "Lid",
+        "edges": [
+          [
+            48.2,
+            24,
+            -3
+          ],
+          [
+            48.2,
+            64,
+            -3
+          ],
+          [
+            68.2,
+            24,
+            -3
+          ],
+          [
+            68.2,
+            64,
+            -3
+          ]
+        ],
+        "radius": 3,
+        "name": "Pad perimeter R3"
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          58.2,
+          30,
+          -5
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 1.6,
+        "depth": 4.5,
+        "thread": "M2x0.4",
+        "thread_class": "6H",
+        "thread_depth": 3.6,
+        "name": "BH1 M2 blind 1",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          58.2,
+          58,
+          -5
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "type": "drilled",
+        "tip_angle": 118,
+        "diameter": 1.6,
+        "depth": 4.5,
+        "thread": "M2x0.4",
+        "thread_class": "6H",
+        "thread_depth": 3.6,
+        "name": "BH1 M2 blind 2",
+        "targets": [
+          "Lid"
+        ]
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "Graphite grey 6061",
+        "density_g_cm3": 2.7,
+        "color": "#424A53",
+        "pbr": {
+          "metallic": 0.75,
+          "roughness": 0.39,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "Lid"
+        ],
+        "material": "Graphite grey 6061"
+      }
+    }
+  ]
+}

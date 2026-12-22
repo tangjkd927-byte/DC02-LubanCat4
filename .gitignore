@@ -35,6 +35,16 @@
 !/release/VL02-C5N-UV08-完整资料.zip
 !/manufacturing/VL02-C5N-UV08/
 
+# VL Series F2A · 正式机械文件、总装模型和试配件
+!/release/VL-JLC-CNC-F2A/
+!/release/VL-F2A-Models.zip
+!/release/VL-JLC-CNC-F2A.zip
+!/release/VL03W-F2A-Test.zip
+!/release/VL03W-JLC-CNC-F2A.zip
+!/release/VL-F2A-SHA256.txt
+!/release/VL01T-F2-ColdFit.zip
+!/release/VL-F2A-files.sha256
+
 # 编辑器和 EDA 临时文件
 **/__pycache__/
 **/.cache/

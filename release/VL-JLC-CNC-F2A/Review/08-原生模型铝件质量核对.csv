@@ -1,0 +1,24 @@
+﻿原生模型,铝件,对应独立模型,密度 g/cm³,模型质量 g,体积差绝对值 mm³
+VL01-F2-Assembly.sc,Block,VL01-F2-Block.stp,2.7,13.34329,0.0
+VL01-F2-Assembly.sc,Hull,VL01-F2-Hull.stp,2.7,185.59778,0.0
+VL01-F2-Assembly.sc,Lid,VL01-F2-Lid.stp,2.7,142.74441,0.0
+VL01-F2-Block.sc,Block,VL01-F2-Block.stp,2.7,13.34329,0.0
+VL01-F2-Hull.sc,Hull,VL01-F2-Hull.stp,2.7,185.59778,0.0
+VL01-F2-Lid.sc,Lid,VL01-F2-Lid.stp,2.7,142.74441,0.0
+VL02-F2-Assembly.sc,Block,VL02-F2-Block.stp,2.7,15.27851,0.0
+VL02-F2-Assembly.sc,Hull,VL02-F2-Hull.stp,2.7,231.50183,3e-07
+VL02-F2-Assembly.sc,Lid,VL02-F2-Lid.stp,2.7,229.53809,0.0
+VL02-F2-Block.sc,Block,VL02-F2-Block.stp,2.7,15.27851,0.0
+VL02-F2-Hull.sc,Hull,VL02-F2-Hull.stp,2.7,231.50183,3e-07
+VL02-F2-Lid.sc,Lid,VL02-F2-Lid.stp,2.7,229.53809,0.0
+VL03W-F2-Assembly-MAX.sc,Block,VL03W-F2-Block.stp,2.7,15.27851,0.0
+VL03W-F2-Assembly-MAX.sc,Hull,VL03W-F2-Hull.stp,2.7,546.17841,5e-07
+VL03W-F2-Assembly-MAX.sc,Lid,VL03W-F2-Lid.stp,2.7,321.2097,0.0
+VL03W-F2-Assembly.sc,Block,VL03W-F2-Block.stp,2.7,15.27851,0.0
+VL03W-F2-Assembly.sc,Hull,VL03W-F2-Hull.stp,2.7,546.17841,5e-07
+VL03W-F2-Assembly.sc,Lid,VL03W-F2-Lid.stp,2.7,321.2097,0.0
+VL03W-F2-Block.sc,Block,VL03W-F2-Block.stp,2.7,15.27851,0.0
+VL03W-F2-Hull.sc,Hull,VL03W-F2-Hull.stp,2.7,546.17841,5e-07
+VL03W-F2-Lid.sc,Lid,VL03W-F2-Lid.stp,2.7,321.2097,0.0
+VL03W-F2-Test-F.sc,F,VL03W-F2-Test-F.stp,2.7,55.1175,0.0
+VL03W-F2-Test-R.sc,R,VL03W-F2-Test-R.stp,2.7,59.47158,0.0

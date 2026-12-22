@@ -1,0 +1,164 @@
+{
+  "commands": [
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "BH1 flange",
+        "corner": [
+          0,
+          0,
+          19.2
+        ],
+        "length": 16,
+        "width": 36,
+        "height": 3,
+        "operation": "new",
+        "body_name": "Block"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "LAN clearance 4x C5",
+        "body": "Block",
+        "edges": [
+          [
+            0,
+            0,
+            20.2
+          ],
+          [
+            0,
+            36,
+            20.2
+          ],
+          [
+            16,
+            0,
+            20.2
+          ],
+          [
+            16,
+            36,
+            20.2
+          ]
+        ],
+        "distance": 5
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "U9 pillar",
+        "corner": [
+          0,
+          10,
+          0
+        ],
+        "length": 16,
+        "width": 16,
+        "height": 19.2,
+        "operation": "join",
+        "targets": [
+          "Block"
+        ]
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "U9 clearance 4x C6.30",
+        "body": "Block",
+        "edges": [
+          [
+            0,
+            10,
+            1
+          ],
+          [
+            0,
+            26,
+            1
+          ],
+          [
+            16,
+            10,
+            1
+          ],
+          [
+            16,
+            26,
+            1
+          ]
+        ],
+        "distance": 6.3
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8,
+          4,
+          19.1
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter": 2.4,
+        "height": 3.2,
+        "operation": "cut",
+        "targets": [
+          "Block"
+        ],
+        "name": "Clear flange hole 1"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8,
+          32,
+          19.1
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter": 2.4,
+        "height": 3.2,
+        "operation": "cut",
+        "targets": [
+          "Block"
+        ],
+        "name": "Clear flange hole 2"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "Machined 6061",
+        "density_g_cm3": 2.7,
+        "color": "#C9CED2",
+        "pbr": {
+          "metallic": 0.74,
+          "roughness": 0.35,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "Block"
+        ],
+        "material": "Machined 6061"
+      }
+    }
+  ]
+}

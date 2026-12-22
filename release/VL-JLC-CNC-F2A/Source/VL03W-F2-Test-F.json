@@ -1,0 +1,199 @@
+{
+  "commands": [
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          8,
+          0,
+          0
+        ],
+        "length": 90,
+        "width": 7.5,
+        "height": 40,
+        "operation": "new",
+        "name": "F blank",
+        "body_name": "F"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          23,
+          0,
+          20
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "diameter": 24,
+        "height": 4.5,
+        "operation": "cut",
+        "targets": [
+          "F"
+        ],
+        "name": "CAM 1 seal recess"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          23,
+          4.5,
+          20
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "diameter": 8.2,
+        "height": 4,
+        "operation": "cut",
+        "targets": [
+          "F"
+        ],
+        "name": "CAM 1 plain through"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          53,
+          0,
+          20
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "diameter": 24,
+        "height": 4.5,
+        "operation": "cut",
+        "targets": [
+          "F"
+        ],
+        "name": "CAM 2 seal recess"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          53,
+          4.5,
+          20
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "diameter": 8.2,
+        "height": 4,
+        "operation": "cut",
+        "targets": [
+          "F"
+        ],
+        "name": "CAM 2 plain through"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          83,
+          0,
+          20
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "diameter": 24,
+        "height": 4.5,
+        "operation": "cut",
+        "targets": [
+          "F"
+        ],
+        "name": "CAM 3 seal recess"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          83,
+          4.5,
+          20
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "diameter": 8.2,
+        "height": 4,
+        "operation": "cut",
+        "targets": [
+          "F"
+        ],
+        "name": "CAM 3 plain through"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "body": "F",
+        "distance": 0.3,
+        "edges": [
+          [
+            27.1,
+            4.5,
+            20
+          ],
+          [
+            57.1,
+            4.5,
+            20
+          ],
+          [
+            87.1,
+            4.5,
+            20
+          ]
+        ],
+        "name": "Wet front x3 0.30 equal legs - 45 deg proposed"
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "Graphite grey 6061",
+        "density_g_cm3": 2.7,
+        "color": "#424A53",
+        "pbr": {
+          "metallic": 0.75,
+          "roughness": 0.39,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "F"
+        ],
+        "material": "Graphite grey 6061"
+      }
+    }
+  ]
+}
